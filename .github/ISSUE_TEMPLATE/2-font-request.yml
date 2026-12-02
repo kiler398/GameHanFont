@@ -1,0 +1,29 @@
+name: 新增尺寸 / 字符需求
+description: 需要新的点阵尺寸、更多汉字或符号
+title: "[需求] "
+labels: ["需求"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 需求类型
+      options: ["新的点阵尺寸", "缺少的汉字", "缺少的符号 / 标点", "非方格尺寸（如 8×12、12×16）", "其他"]
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: 具体内容
+      placeholder: 例如：需要 9×9；或缺少「堃」「囧」
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: 用在哪个游戏 / 平台
+      placeholder: 例如：SFC《XXX》汉化
+  - type: textarea
+    id: detail
+    attributes:
+      label: 补充说明
+      description: 原游戏字库的格子大小、每字字节数、显示截图等都很有帮助

@@ -1,0 +1,43 @@
+name: 字形问题
+description: 某个字难认、笔画粘连、和别的字分不清，或字形有错
+title: "[字形] "
+labels: ["字形"]
+body:
+  - type: input
+    id: char
+    attributes:
+      label: 字
+      description: 有问题的字，可以填多个
+      placeholder: 例如：魔
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: 尺寸
+      multiple: true
+      options: ["7px", "8px", "10px", "12px", "16px"]
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options: ["难认 / 笔画粘连", "和别的字分不清", "字形错误", "位置或基线不对", "其他"]
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 说明
+      description: 在哪个游戏、什么场景下看到的；和哪个字分不清；截图也欢迎
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 修改建议（可选）
+      description: 可以直接画点阵，"." 为空，"#" 为实
+      render: text
+      placeholder: |
+        ........
+        ...#....
+        .#####..

@@ -1,0 +1,34 @@
+name: 字体推荐
+description: 推荐可以作为字源的开源点阵字体或矢量字体
+title: "[字体推荐] "
+labels: ["字体推荐"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 字体名称
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 项目地址
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: 授权协议
+      placeholder: 例如：OFL 1.1 / CC0 / MIT
+    validations:
+      required: true
+  - type: input
+    id: sizes
+    attributes:
+      label: 原生尺寸
+      placeholder: 例如：9px、11px
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由
+      description: 覆盖哪些字、适合什么风格的游戏

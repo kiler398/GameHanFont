@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameHanFont · 复古游戏汉化点阵字库</title>
+<meta name="description" content="面向复古游戏汉化的中文点阵字库：7 / 8 / 10 / 12 / 16 px，GB2312 一级汉字 + 符号 + 半角英数，提供 TTF、BDF、BIN、TBL、HEX、PNG 图集。">
+<style>
+  :root {
+    --bg: #121214; --panel: #1b1b20; --panel2: #24242b; --line: #33333d;
+    --text: #f1eee6; --muted: #9e9aa6; --accent: #ff5a4e; --accent2: #7fd1b9; --warn: #ffb347;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  body { overflow-x: clip; }
+  #heroCanvas { max-width: 100%; height: auto !important; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  canvas { image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+  header.top { position: sticky; top: 0; z-index: 10; background: rgba(18,18,20,.92); backdrop-filter: blur(6px);
+               border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; gap: 22px; height: 56px; }
+  header.top .logo { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; }
+  header.top nav { display: flex; gap: 18px; margin-left: auto; font-size: 14px; }
+  header.top nav a { color: var(--muted); }
+  header.top nav a:hover { color: var(--text); text-decoration: none; }
+  .ver { font-size: 12px; color: var(--bg); background: var(--accent); border-radius: 4px; padding: 0 6px; font-weight: 700; }
+
+  .hero { padding: 56px 0 40px; border-bottom: 1px solid var(--line);
+          background: repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 1px, transparent 1px 4px), radial-gradient(1200px 300px at 50% -60px, #3a1d1b 0%, transparent 70%); }
+  .hero h1 { margin: 0; }
+  .hero p.lead { color: var(--muted); max-width: 720px; margin: 18px 0 24px; font-size: 16px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 999px;
+          padding: 5px 14px; font-size: 13px; cursor: pointer; user-select: none; }
+  .chip.on { background: var(--accent); color: #1b0806; border-color: var(--accent); font-weight: 600; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; border-radius: 8px; padding: 9px 16px; font-weight: 600;
+         border: 1px solid var(--line); background: var(--panel2); color: var(--text); cursor: pointer; font-size: 14px; }
+  .btn.primary { background: var(--accent); color: #1b0806; border-color: var(--accent); }
+  .btn:hover { text-decoration: none; filter: brightness(1.08); }
+  .stats { display: flex; gap: 28px; margin-top: 30px; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 22px; color: var(--accent2); }
+  .stat span { color: var(--muted); font-size: 13px; }
+
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  section h2 { margin: 0 0 6px; font-size: 22px; }
+  section .sub { color: var(--muted); margin: 0 0 22px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+
+  /* tester */
+  .tester-ctrl { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin-bottom: 14px; }
+  .tester-ctrl label { color: var(--muted); font-size: 13px; display: flex; align-items: center; gap: 8px; }
+  textarea { width: 100%; min-height: 86px; resize: vertical; background: var(--panel2); color: var(--text);
+             border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font: inherit; }
+  input[type=text], select { background: var(--panel2); color: var(--text); border: 1px solid var(--line);
+             border-radius: 8px; padding: 7px 10px; font: inherit; }
+  input[type=range] { accent-color: var(--accent); }
+  .screen { margin-top: 14px; border-radius: 8px; overflow: auto; padding: 16px; border: 1px solid var(--line); }
+  .missing { color: var(--warn); font-size: 13px; margin-top: 8px; min-height: 1.2em; }
+
+  /* sizes */
+  .sizes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: 16px; }
+  .size-card .sample canvas, .screen canvas { max-width: none; }
+  .screen, #gridWrap, .size-card .sample { max-width: 100%; }
+  .size-card h3 { margin: 0; font-size: 18px; display: flex; align-items: baseline; gap: 10px; }
+  .size-card h3 small { color: var(--muted); font-weight: 400; font-size: 13px; }
+  .size-card .sample { background: #0b0b0d; border-radius: 6px; padding: 10px; margin: 12px 0; overflow: hidden; }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; font-size: 13px; }
+  .kv dt { color: var(--muted); }
+  .kv dd { margin: 0; }
+  .dl { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .dl a { font-size: 12px; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; color: var(--text); background: var(--panel2); }
+  .dl a:hover { border-color: var(--accent); text-decoration: none; }
+  .bar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; margin-top: 10px; background: var(--panel2); }
+  .bar i { display: block; height: 100%; }
+  .legend { font-size: 12px; color: var(--muted); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  .legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 4px; }
+
+  /* browser */
+  .browser { display: grid; grid-template-columns: 1fr 320px; gap: 16px; align-items: start; }
+  .browser-ctrl { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+  #gridWrap { background: #0b0b0d; border-radius: 8px; padding: 10px; overflow: auto; }
+  #gridCanvas { cursor: pointer; }
+  .detail h3 { margin: 0 0 4px; font-size: 32px; }
+  .detail .codes { color: var(--muted); font-size: 13px; }
+  .detail .big { background: #0b0b0d; border-radius: 8px; padding: 14px; margin: 12px 0; display: flex; justify-content: center; }
+  .detail .all { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
+  .detail .all div { text-align: center; font-size: 11px; color: var(--muted); }
+  .detail .all canvas { background: #0b0b0d; border-radius: 4px; margin-bottom: 3px; }
+  .detail code { font-size: 11px; word-break: break-all; color: var(--accent2); }
+
+  /* changes */
+  .ba { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; margin: 14px 0 8px; }
+  .ba figure { margin: 0; background: #0b0b0d; border-radius: 8px; padding: 8px 6px 6px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .ba .pair { display: flex; gap: 6px; align-items: center; }
+  .ba .arrow { color: var(--muted); font-size: 12px; }
+  .ba figcaption { font-size: 12px; color: var(--muted); }
+  .ba-col { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+  .ba-col .tag { font-size: 12px; color: var(--muted); }
+  .ba-col .tag.new { color: var(--accent); }
+  .ba-col canvas { background: #0b0b0d; border-radius: 6px; padding: 8px; box-sizing: content-box; max-width: 100%; }
+
+  /* feedback */
+  .fb { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 14px; }
+  .fb-card { display: flex; flex-direction: column; gap: 6px; color: var(--text); min-height: 150px; transition: border-color .15s; }
+  .fb-card:hover { border-color: var(--accent); text-decoration: none; }
+  .fb-card b { font-size: 16px; }
+  .fb-card span { color: var(--muted); font-size: 14px; flex: 1; }
+  .fb-card em { font-style: normal; color: var(--accent); font-weight: 600; font-size: 14px; }
+  .report { margin-top: 12px; }
+  @media (prefers-reduced-motion: reduce) { .fb-card { transition: none; } }
+
+  /* license */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .credits li { margin-bottom: 6px; }
+  footer { padding: 30px 0 50px; color: var(--muted); font-size: 13px; }
+  pre { background: #0b0b0d; border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow: auto; font-size: 12.5px; }
+
+  @media (max-width: 860px) {
+    .browser, .grid2 { grid-template-columns: 1fr; }
+    header.top nav { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#"><canvas id="logoCanvas"></canvas><span>GameHanFont</span><span class="ver" id="ver">v</span></a>
+    <nav>
+      <a href="#changes">本版修正</a><a href="#tester">试字</a><a href="#sizes">规格与下载</a><a href="#browser">字符查询</a><a href="#formats">格式</a><a href="#feedback">反馈</a><a href="#license">授权</a>
+      <a id="repoLink" href="#">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1><canvas id="heroCanvas" aria-label="GameHanFont 复古游戏汉化点阵字库"></canvas></h1>
+    <p class="lead">面向复古游戏汉化的中文点阵字库。小尺寸全部使用原生点阵字形，不做矢量缩放；
+      提供 7 / 8 / 10 / 12 / 16 像素五种规格，可直接写回 FC、GB、SFC、MD、GBA、PS1 等平台的游戏字库。</p>
+    <div class="chips" style="margin-bottom:22px">
+      <a class="btn primary" href="#sizes">下载字库</a>
+      <a class="btn" href="#tester">在线试字</a>
+      <a class="btn" id="repoBtn" href="#">GitHub 仓库</a>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+</div>
+
+<section id="changes">
+  <div class="wrap">
+    <h2>本版修正 <span class="ver" id="chVer"></span></h2>
+    <p class="sub">只展示本版改动过的字形，左右 / 上下对比。</p>
+    <div class="panel" style="margin-bottom:16px">
+      <b>8px：笔画粘连的字换成更通透的 7×7 字形</b>
+      <div class="ba" id="ba8"></div>
+      <span class="sub" id="ba8note"></span>
+    </div>
+    <div class="grid2">
+      <div class="panel"><b>16px：半角英数改为常规粗细</b><div class="ba-col" id="ba16"></div></div>
+      <div class="panel"><b>12px：满格字形步进 12 → 13px，字不再相连</b><div class="ba-col" id="ba12"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="tester">
+  <div class="wrap">
+    <h2>在线试字</h2>
+    <p class="sub">按原始像素渲染，所见即游戏里的效果。英文与数字默认走半角字模。</p>
+    <div class="panel">
+      <div class="tester-ctrl">
+        <label>尺寸 <span class="chips" id="sizeChips"></span></label>
+        <label>放大 <input type="range" id="scale" min="1" max="6" value="3"> <span id="scaleVal">3×</span></label>
+        <label>配色 <select id="theme">
+          <option value="night">夜空 白字</option>
+          <option value="gb">GB 绿屏</option>
+          <option value="nes">FC 蓝框</option>
+          <option value="paper">纸张 黑字</option>
+        </select></label>
+        <label><input type="checkbox" id="fullAscii"> 英数用全角</label>
+        <label>每行 <input type="text" id="cols" value="0" style="width:54px"> 字（0 = 不换行）</label>
+      </div>
+      <textarea id="text">勇者斗恶龙：你获得了１００金币！
+村长：“魔王的城堡在北方的山后面，请务必小心。”
+【道具】回复药 ×3　HP 120/120　LV.7
+Press START. Save? [Yes/No]</textarea>
+      <div class="screen" id="screen"><canvas id="testCanvas"></canvas></div>
+      <div class="missing" id="missing"></div>
+    </div>
+  </div>
+</section>
+
+<section id="sizes">
+  <div class="wrap">
+    <h2>规格与下载</h2>
+    <p class="sub">每个尺寸都包含 GB2312 一级汉字 3755 字 + GB2312 符号区（共 4437 全角字）和 95 个半角 ASCII。</p>
+    <div class="sizes" id="sizeCards"></div>
+  </div>
+</section>
+
+<section id="browser">
+  <div class="wrap">
+    <h2>字符查询</h2>
+    <p class="sub">按 GB2312 区浏览，或直接输入要查的字。点击任意字查看五个尺寸的字形、编码与来源。</p>
+    <div class="browser">
+      <div class="panel">
+        <div class="browser-ctrl">
+          <span class="chips" id="sizeChips2"></span>
+          <select id="zone"></select>
+          <input type="text" id="search" placeholder="输入字或 U+XXXX / B0A1" style="width:200px">
+        </div>
+        <div id="gridWrap"><canvas id="gridCanvas"></canvas></div>
+      </div>
+      <div class="panel detail" id="detail"></div>
+    </div>
+  </div>
+</section>
+
+<section id="formats">
+  <div class="wrap">
+    <h2>文件格式</h2>
+    <p class="sub">各尺寸目录 <code>dist/&lt;尺寸&gt;/</code> 下的文件：</p>
+    <div class="grid2">
+      <div class="panel">
+        <dl class="kv">
+          <dt>.ttf</dt><dd>现代引擎、编辑器预览。像素轮廓，请在原生字号或整数倍使用</dd>
+          <dt>.bdf</dt><dd>标准点阵字库，适合二次编辑和转换</dd>
+          <dt>.hex</dt><dd><code>码位:点阵十六进制</code>，一行一字，便于 diff</dd>
+          <dt>.json</dt><dd>度量、步进、Unicode ↔ GB2312 ↔ 序号映射</dd>
+          <dt>-fullwidth.bin/.tbl</dt><dd>全角字模，GB2312 顺序 A1A1–D7F9，附码表</dd>
+          <dt>-halfwidth.bin/.tbl</dt><dd>半角字模，ASCII 20–7E，附码表</dd>
+          <dt>-atlas.png</dt><dd>白字透明底纹理图集，全角每行 64 字</dd>
+        </dl>
+      </div>
+      <div class="panel">
+        <b>BIN 布局</b>
+        <pre>1bpp，逐行存储，每行最高位 = 最左像素
+行宽不足 8 的倍数时补齐到整字节，无文件头
+
+偏移 = 序号 × 每字字节数
+  8×8   →  8 B     10×10 → 20 B
+  12×12 → 24 B     16×16 → 32 B
+
+序号 ↔ GB2312 码见 .tbl / .json</pre>
+        <span class="sub">需要 2bpp / 4bpp、8×8 分块等主机格式时，按目标平台自行转换。</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="feedback">
+  <div class="wrap">
+    <h2>反馈与需求</h2>
+    <p class="sub">字库还在持续打磨。用在你的汉化项目里遇到问题、需要新尺寸，或者知道好用的字源，都欢迎提 Issue。</p>
+    <div class="fb">
+      <a class="panel fb-card" data-tpl="1-glyph.yml" href="#">
+        <b>字形问题</b><span>某个字难认、笔画粘连、和别的字分不清。可以直接画点阵给出修改建议。</span><em>报告字形 →</em></a>
+      <a class="panel fb-card" data-tpl="2-font-request.yml" href="#">
+        <b>新增尺寸 / 字符</b><span>需要 9×9、8×12、12×16 等规格，或缺少某些汉字、符号。</span><em>提需求 →</em></a>
+      <a class="panel fb-card" data-tpl="3-font-suggestion.yml" href="#">
+        <b>字体推荐</b><span>推荐可作字源的开源点阵或矢量字体，注明授权协议即可。</span><em>推荐字体 →</em></a>
+      <a class="panel fb-card" data-tpl="4-platform.yml" href="#">
+        <b>主机格式</b><span>需要 SFC、GBA、FC、GB 等平台可直接写回的分块格式。</span><em>提格式需求 →</em></a>
+    </div>
+    <p class="sub" style="margin-top:14px">在上面“字符查询”里点开任意字，也可以一键报告这个字。</p>
+  </div>
+</section>
+
+<section id="license">
+  <div class="wrap">
+    <h2>授权与致谢</h2>
+    <div class="grid2">
+      <div class="panel">
+        <p>字库以 <b>SIL Open Font License 1.1</b> 发布，可免费用于汉化补丁与商业项目。</p>
+        <ul>
+          <li>再分发时保留 <code>LICENSE</code> 与 <code>LICENSES/upstream/</code> 中的版权声明</li>
+          <li>修改后的版本不得使用上游保留字体名称（如 “Fusion Pixel”）</li>
+          <li>字体文件不得单独售卖；随游戏补丁、软件一起分发不受限制</li>
+        </ul>
+        <a class="btn" id="licLink" href="LICENSE">查看 LICENSE</a>
+      </div>
+      <div class="panel">
+        <p>字形以以下开源字体为基础，由作者针对游戏场景整理、补全符号并持续修正：</p>
+        <ul class="credits">
+          <li><b>Fusion Pixel</b>（缝合像素）· TakWolf · OFL 1.1</li>
+          <li><b>ChillBitmap</b>（寒蝉点阵体）· warren2060 · OFL 1.1</li>
+          <li><b>Vonwaon Bitmap</b>（凤凰点阵体）· Haoyu Qiu · CC0 1.0</li>
+          <li><b>GNU Unifont</b> · Roman Czyborra, Paul Hardy 等 · OFL 1.1（16px 半角）</li>
+        </ul>
+        <span class="sub">每个字的来源见字符查询，或各尺寸 <code>glyphs/&lt;尺寸&gt;/provenance.tsv</code>。</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">GameHanFont · <span id="ver2"></span> · 字形与网站内容以 OFL 1.1 / 仓库所注授权发布</div></footer>
+
+<script>
+const CONFIG = {
+  repo: "https://github.com/kiler398/GameHanFont",
+  dataDir: "site/data/",
+  distDir: "dist/",
+};
+
+const SIZE_COLORS = ["#ff5a4e", "#7fd1b9", "#f2c14e", "#8fa8ff", "#d39bff", "#ff9f6b", "#4dd0e1"];
+const THEMES = {
+  night: { bg: "#0b0b0d", fg: "#ffffff", border: "#26324f" },
+  gb:    { bg: "#9bbc0f", fg: "#0f380f", border: "#306230" },
+  nes:   { bg: "#0000a8", fg: "#ffffff", border: "#fcfcfc" },
+  paper: { bg: "#f4efe1", fg: "#1d1a14", border: "#c9bfa3" },
+};
+
+let INDEX = null;
+const FONTS = {};            // id -> {cell, half, full(Uint8Array), halfData, map, halfMap, ...}
+let testSize = "8px", browseSize = "8px", selected = "魔";
+
+function hexToBytes(h) { const a = new Uint8Array(h.length / 2); for (let i = 0; i < a.length; i++) a[i] = parseInt(h.substr(i * 2, 2), 16); return a; }
+
+async function loadIndex() {
+  INDEX = await (await fetch(CONFIG.dataDir + "index.json")).json();
+}
+async function loadFont(id) {
+  if (FONTS[id]) return FONTS[id];
+  const d = await (await fetch(CONFIG.dataDir + id + ".json")).json();
+  const f = { ...d, fullBytes: hexToBytes(d.full), halfBytes: hexToBytes(d.halfData), map: new Map(), halfMap: new Map() };
+  [...INDEX.charset].forEach((c, i) => f.map.set(c, i));
+  [...INDEX.halfCharset].forEach((c, i) => f.halfMap.set(c, i));
+  f.bprFull = Math.ceil(f.cell[0] / 8); f.bpgFull = f.bprFull * f.cell[1];
+  f.bprHalf = Math.ceil(f.half[0] / 8); f.bpgHalf = f.bprHalf * f.half[1];
+  FONTS[id] = f;
+  return f;
+}
+
+// returns {w, h, px(x,y)} or null
+function glyph(f, ch, preferHalf = true) {
+  if (preferHalf && f.halfMap.has(ch)) {
+    const i = f.halfMap.get(ch), o = i * f.bpgHalf, b = f.halfBytes, bpr = f.bprHalf;
+    return { w: f.half[0], h: f.half[1], adv: f.advance.halfwidth, px: (x, y) => (b[o + y * bpr + (x >> 3)] >> (7 - (x & 7))) & 1 };
+  }
+  if (f.map.has(ch)) {
+    const i = f.map.get(ch), o = i * f.bpgFull, b = f.fullBytes, bpr = f.bprFull;
+    return { w: f.cell[0], h: f.cell[1], adv: f.advance.fullwidth, px: (x, y) => (b[o + y * bpr + (x >> 3)] >> (7 - (x & 7))) & 1 };
+  }
+  return null;
+}
+const FW = new Map([...("０１２３４５６７８９ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ")].map(c => [String.fromCharCode(c.charCodeAt(0) - 0xFEE0), c]));
+
+// layout text -> list of lines of glyphs
+function layout(f, text, { fullAscii = false, cols = 0 } = {}) {
+  const lines = [], missing = new Set();
+  for (const raw of text.split("\n")) {
+    let line = [], width = 0, count = 0;
+    for (let ch of raw) {
+      if (fullAscii && FW.has(ch)) ch = FW.get(ch);
+      if (fullAscii && ch === " ") ch = "　";
+      let g = glyph(f, ch, !fullAscii);
+      if (!g) { missing.add(ch); g = { w: f.cell[0], h: f.cell[1], adv: f.advance.fullwidth, px: () => 0, missing: true }; }
+      const units = g.w === f.cell[0] ? 1 : 0.5;
+      if (cols > 0 && count + units > cols) { lines.push(line); line = []; count = 0; }
+      line.push(g); count += units;
+    }
+    lines.push(line);
+  }
+  return { lines, missing };
+}
+
+function drawLayout(canvas, f, lay, scale, theme, pad = 6) {
+  const lineH = f.cell[1] + Math.max(2, Math.round(f.cell[1] / 4));
+  const width = Math.max(...lay.lines.map(l => l.reduce((s, g) => s + g.adv, 0)), 8);
+  const W = width + pad * 2, H = lay.lines.length * lineH - (lineH - f.cell[1]) + pad * 2;
+  canvas.width = W * scale; canvas.height = H * scale;
+  canvas.style.width = W * scale + "px"; canvas.style.height = H * scale + "px";
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = theme.bg; ctx.fillRect(0, 0, canvas.width, canvas.height);
+  lay.lines.forEach((line, li) => {
+    let x = pad; const y0 = pad + li * lineH;
+    for (const g of line) {
+      const yoff = f.cell[1] - g.h;
+      if (g.missing) { ctx.fillStyle = "#ff6b6b"; ctx.fillRect(x * scale, (y0 + f.cell[1] - 1) * scale, g.w * scale, scale); }
+      else {
+        ctx.fillStyle = theme.fg;
+        for (let y = 0; y < g.h; y++) for (let xx = 0; xx < g.w; xx++)
+          if (g.px(xx, y)) ctx.fillRect((x + xx) * scale, (y0 + yoff + y) * scale, scale, scale);
+      }
+      x += g.adv;
+    }
+  });
+}
+
+function drawGlyph(canvas, f, ch, scale, fg = "#fff", bg = null, grid = false) {
+  const g = glyph(f, ch, false) || glyph(f, ch, true);
+  const w = g ? g.w : f.cell[0], h = f.cell[1];
+  canvas.width = w * scale; canvas.height = h * scale;
+  canvas.style.width = w * scale + "px"; canvas.style.height = h * scale + "px";
+  const ctx = canvas.getContext("2d");
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  if (bg) { ctx.fillStyle = bg; ctx.fillRect(0, 0, canvas.width, canvas.height); }
+  if (!g) return;
+  ctx.fillStyle = fg;
+  for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) if (g.px(x, y)) ctx.fillRect(x * scale, y * scale, scale, scale);
+  if (grid && scale >= 8) {
+    ctx.strokeStyle = "rgba(255,255,255,.08)";
+    for (let i = 0; i <= w; i++) { ctx.beginPath(); ctx.moveTo(i * scale + .5, 0); ctx.lineTo(i * scale + .5, h * scale); ctx.stroke(); }
+    for (let i = 0; i <= h; i++) { ctx.beginPath(); ctx.moveTo(0, i * scale + .5); ctx.lineTo(w * scale, i * scale + .5); ctx.stroke(); }
+  }
+}
+
+function sizeChips(el, current, onPick) {
+  el.innerHTML = "";
+  for (const s of INDEX.sizes) {
+    const c = document.createElement("span");
+    c.className = "chip" + (s.id === current ? " on" : "");
+    c.textContent = s.id;
+    c.onclick = () => { onPick(s.id); sizeChips(el, s.id, onPick); };
+    el.appendChild(c);
+  }
+}
+
+function issueUrl(tpl, params = {}) {
+  const q = new URLSearchParams({ template: tpl, ...params });
+  return `${CONFIG.repo}/issues/new?${q.toString()}`;
+}
+
+// ---------------------------------------------------------------- tester
+async function renderTester() {
+  const f = await loadFont(testSize);
+  const scale = +document.getElementById("scale").value;
+  document.getElementById("scaleVal").textContent = scale + "×";
+  const theme = THEMES[document.getElementById("theme").value];
+  const cols = parseInt(document.getElementById("cols").value) || 0;
+  const lay = layout(f, document.getElementById("text").value, { fullAscii: document.getElementById("fullAscii").checked, cols });
+  const scr = document.getElementById("screen");
+  scr.style.background = theme.bg; scr.style.borderColor = theme.border;
+  drawLayout(document.getElementById("testCanvas"), f, lay, scale, theme);
+  document.getElementById("missing").textContent = lay.missing.size ? "字库中没有：" + [...lay.missing].join(" ") : "";
+}
+
+// ---------------------------------------------------------------- size cards
+async function renderSizes() {
+  const host = document.getElementById("sizeCards");
+  host.innerHTML = "";
+  for (const s of INDEX.sizes) {
+    const f = await loadFont(s.id);
+    const card = document.createElement("div");
+    card.className = "panel size-card";
+    const srcTotal = Object.values(s.sources).reduce((a, b) => a + b, 0);
+    const srcNames = Object.keys(s.sources);
+    const fileLinks = s.files.map(fn => {
+      const short = fn.replace("GameHanFont-" + s.id, "").replace(/^[-.]/, "") || fn;
+      return `<a href="${CONFIG.distDir}${s.id}/${fn}" download>${short}</a>`;
+    }).join("");
+    card.innerHTML = `
+      <h3>${s.id} <small>${s.label}</small></h3>
+      <div class="sample"><canvas></canvas></div>
+      <dl class="kv">
+        <dt>全角</dt><dd>${s.cell[0]}×${s.cell[1]} 格 · ${s.count} 字 · ${s.bpg.fullwidth} B/字 · BIN ${(s.count * s.bpg.fullwidth / 1024).toFixed(1)} KB</dd>
+        <dt>半角</dt><dd>${s.half[0]}×${s.half[1]} 格 · ${s.halfCount} 字 · ${s.bpg.halfwidth} B/字</dd>
+        <dt>步进</dt><dd>全角 ${f.advance.fullwidth} px · 半角 ${f.advance.halfwidth} px</dd>
+      </dl>
+      <div class="bar">${srcNames.map((n, i) => `<i style="width:${100 * s.sources[n] / srcTotal}%;background:${SIZE_COLORS[i % 7]}" title="${n}: ${s.sources[n]}"></i>`).join("")}</div>
+      <div class="legend">${srcNames.map((n, i) => `<span><i style="background:${SIZE_COLORS[i % 7]}"></i>${n} ${s.sources[n]}</span>`).join("")}</div>
+      <div class="dl">${fileLinks}</div>`;
+    host.appendChild(card);
+    const lay = layout(f, "勇者斗恶龙 HP 120\n魔王的城堡在北方。", {});
+    drawLayout(card.querySelector("canvas"), f, lay, s.cell[1] <= 8 ? 3 : 2, THEMES.night, 2);
+  }
+}
+
+// ---------------------------------------------------------------- browser
+function zones() {
+  const z = new Map();
+  INDEX.gb2312.forEach((code, i) => {
+    const row = parseInt(code.substr(0, 2), 16) - 0xA0;
+    if (!z.has(row)) z.set(row, []);
+    z.get(row).push(i);
+  });
+  return z;
+}
+let ZONES = null, gridItems = [];
+function zoneLabel(row) {
+  if (row <= 9) return ["", "01 区 标点", "02 区 序号", "03 区 全角英数", "04 区 平假名", "05 区 片假名", "06 区 希腊字母", "07 区 俄文字母", "08 区 拼音 注音", "09 区 制表符"][row];
+  const first = INDEX.charset[ZONES.get(row)[0]];
+  return `${String(row).padStart(2, "0")} 区 ${first}…`;
+}
+async function renderGrid() {
+  const f = await loadFont(browseSize);
+  const scale = f.cell[1] <= 8 ? 3 : f.cell[1] <= 12 ? 2 : 2;
+  const row = +document.getElementById("zone").value;
+  gridItems = ZONES.get(row);
+  const cols = 16, cw = f.cell[0] * scale + 10, ch = f.cell[1] * scale + 10;
+  const cv = document.getElementById("gridCanvas");
+  const rows = Math.ceil(gridItems.length / cols);
+  cv.width = cols * cw; cv.height = rows * ch; cv.style.width = cv.width + "px"; cv.style.height = cv.height + "px";
+  const ctx = cv.getContext("2d");
+  ctx.fillStyle = "#0b0b0d"; ctx.fillRect(0, 0, cv.width, cv.height);
+  gridItems.forEach((gi, k) => {
+    const c = INDEX.charset[gi], g = glyph(f, c, false);
+    const X = (k % cols) * cw + 5, Y = Math.floor(k / cols) * ch + 5;
+    if (c === selected) { ctx.fillStyle = "#4a2522"; ctx.fillRect(X - 4, Y - 4, cw - 2, ch - 2); }
+    ctx.fillStyle = "#e6ebf5";
+    for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) if (g.px(x, y)) ctx.fillRect(X + x * scale, Y + y * scale, scale, scale);
+  });
+  cv.onclick = e => {
+    const r = cv.getBoundingClientRect();
+    const k = Math.floor((e.clientY - r.top) / ch) * cols + Math.floor((e.clientX - r.left) / cw);
+    if (k >= 0 && k < gridItems.length) { selected = INDEX.charset[gridItems[k]]; renderGrid(); renderDetail(); }
+  };
+}
+async function renderDetail() {
+  const el = document.getElementById("detail");
+  const c = selected;
+  const i = INDEX.charset.indexOf(c);
+  const hi = INDEX.halfCharset.indexOf(c);
+  const f = await loadFont(browseSize);
+  const isHalf = i < 0 && hi >= 0;
+  const srcIdx = isHalf ? f.srcHalf[hi] : f.src[i];
+  const src = f.sources[parseInt(srcIdx, 36)];
+  const gb = i >= 0 ? INDEX.gb2312[i] : "—";
+  const g = glyph(f, c, isHalf);
+  let hex = "";
+  if (g) { const bpr = Math.ceil(g.w / 8); for (let y = 0; y < g.h; y++) { for (let b = 0; b < bpr; b++) { let v = 0; for (let x = 0; x < 8; x++) { const xx = b * 8 + x; if (xx < g.w && g.px(xx, y)) v |= 1 << (7 - x); } hex += v.toString(16).padStart(2, "0").toUpperCase(); } } }
+  el.innerHTML = `
+    <h3>${c}</h3>
+    <div class="codes">U+${c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0")} · GB2312 ${gb} · 序号 ${isHalf ? hi + "（半角）" : i}</div>
+    <div class="big"><canvas id="bigCanvas"></canvas></div>
+    <div class="codes">${browseSize} 来源：${src}</div>
+    <div style="margin:10px 0 4px" class="codes">五个尺寸 1× / 4×</div>
+    <div class="all" id="allSizes"></div>
+    <div style="margin-top:12px" class="codes">${browseSize} 点阵（BIN 字节）</div>
+    <code>${hex}</code>
+    <div><a class="btn report" target="_blank" rel="noopener" href="${issueUrl("1-glyph.yml", { title: "[字形] " + c, char: c })}">报告这个字</a></div>`;
+  const scale = Math.floor(220 / f.cell[1]);
+  drawGlyph(document.getElementById("bigCanvas"), f, c, scale, "#ffffff", "#0b0b0d", true);
+  const host = document.getElementById("allSizes");
+  for (const s of INDEX.sizes) {
+    const ff = await loadFont(s.id);
+    const box = document.createElement("div");
+    const c1 = document.createElement("canvas"), c4 = document.createElement("canvas");
+    drawGlyph(c1, ff, c, 1, "#fff", "#0b0b0d"); drawGlyph(c4, ff, c, 4, "#fff", "#0b0b0d");
+    box.appendChild(c4); box.appendChild(c1); box.appendChild(document.createTextNode(s.id));
+    c1.style.margin = "0 auto 3px";
+    host.appendChild(box);
+  }
+}
+function doSearch(q) {
+  q = q.trim(); if (!q) return;
+  let c = null;
+  if (/^u\+[0-9a-f]{4,5}$/i.test(q)) c = String.fromCodePoint(parseInt(q.slice(2), 16));
+  else if (/^[a-f0-9]{4}$/i.test(q) && INDEX.gb2312.includes(q.toUpperCase())) c = INDEX.charset[INDEX.gb2312.indexOf(q.toUpperCase())];
+  else c = [...q][0];
+  const i = INDEX.charset.indexOf(c);
+  if (i < 0 && INDEX.halfCharset.indexOf(c) < 0) { document.getElementById("detail").innerHTML = `<h3>${c}</h3><p class="codes">不在字库中（GB2312 一级汉字 + 符号 + ASCII）。</p>`; return; }
+  selected = c;
+  if (i >= 0) document.getElementById("zone").value = parseInt(INDEX.gb2312[i].substr(0, 2), 16) - 0xA0;
+  renderGrid(); renderDetail();
+}
+
+// ---------------------------------------------------------------- changes (before / after)
+function hexGlyph(h, w, hgt) {
+  const b = hexToBytes(h), bpr = Math.ceil(w / 8);
+  return { w, h: hgt, adv: w, px: (x, y) => (b[y * bpr + (x >> 3)] >> (7 - (x & 7))) & 1 };
+}
+function paint(cv, glyphs, scale, fg, bg, gapPx = 0) {
+  const H = Math.max(...glyphs.map(g => g.h)), W = glyphs.reduce((s, g) => s + g.adv + gapPx, 0) - gapPx;
+  cv.width = W * scale; cv.height = H * scale; cv.style.width = W * scale + "px"; cv.style.height = H * scale + "px";
+  const ctx = cv.getContext("2d");
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, cv.width, cv.height);
+  ctx.fillStyle = fg; let x0 = 0;
+  for (const g of glyphs) { for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) if (g.px(x, y)) ctx.fillRect((x0 + x) * scale, y * scale, scale, scale); x0 += g.adv + gapPx; }
+}
+async function renderChanges() {
+  let ch;
+  try { ch = await (await fetch(CONFIG.dataDir + "changes.json")).json(); } catch (e) { document.getElementById("changes").style.display = "none"; return; }
+  document.getElementById("chVer").textContent = "v" + ch.version;
+  const g8 = ch.glyph8, host = document.getElementById("ba8");
+  host.innerHTML = "";
+  [...g8.chars].forEach((c, i) => {
+    const fig = document.createElement("figure");
+    const pair = document.createElement("div"); pair.className = "pair";
+    const a = document.createElement("canvas"), b = document.createElement("canvas");
+    paint(a, [hexGlyph(g8.old[i], g8.w, g8.h)], 4, "#9e9aa6", "#0b0b0d");
+    paint(b, [hexGlyph(g8.new[i], g8.w, g8.h)], 4, "#ffffff", "#0b0b0d");
+    const ar = document.createElement("span"); ar.className = "arrow"; ar.textContent = "→";
+    pair.append(a, ar, b);
+    const cap = document.createElement("figcaption"); cap.textContent = c;
+    fig.append(pair, cap); host.appendChild(fig);
+  });
+  document.getElementById("ba8note").textContent = `共 ${g8.chars.length} 例；灰色为旧版，白色为新版。`;
+  const a16 = ch.ascii16, h16 = document.getElementById("ba16"); h16.innerHTML = "";
+  for (const [lab, key, fg] of [["v0.1", "old", "#9e9aa6"], ["v" + ch.version, "new", "#ffffff"]]) {
+    const t = document.createElement("span"); t.className = "tag" + (key === "new" ? " new" : ""); t.textContent = lab;
+    const cv = document.createElement("canvas");
+    paint(cv, [...a16.text].map(c => hexGlyph(a16[key][c], a16.w, a16.h)), 2, fg, "#0b0b0d");
+    h16.append(t, cv);
+  }
+  const f12 = await loadFont("12px"), h12 = document.getElementById("ba12"); h12.innerHTML = "";
+  const gl = [...ch.advance12.text].map(c => glyph(f12, c, false));
+  for (const [lab, adv, fg, cls] of [["步进 " + ch.advance12.before + " px", ch.advance12.before, "#9e9aa6", ""], ["步进 " + ch.advance12.after + " px", ch.advance12.after, "#ffffff", " new"]]) {
+    const t = document.createElement("span"); t.className = "tag" + cls; t.textContent = lab;
+    const cv = document.createElement("canvas");
+    paint(cv, gl, 2, fg, "#0b0b0d", adv - 12);
+    h12.append(t, cv);
+  }
+}
+
+// ---------------------------------------------------------------- hero & boot
+async function renderHero() {
+  const f = await loadFont("16px");
+  const lay = layout(f, "复古游戏汉化点阵字库", {});
+  drawLayout(document.getElementById("heroCanvas"), f, lay, 3, { bg: "rgba(0,0,0,0)", fg: "#ffffff" }, 0);
+  const f8 = await loadFont("8px");
+  drawLayout(document.getElementById("logoCanvas"), f8, layout(f8, "汉", {}), 3, { bg: "rgba(0,0,0,0)", fg: "#ff5a4e" }, 0);
+  const st = document.getElementById("stats");
+  const total = INDEX.sizes.length;
+  st.innerHTML = [
+    [total, "种规格（7–16 px）"], [INDEX.charset.length, "个全角字 / 每规格"], [INDEX.halfCharset.length, "个半角英数"], [7, "种输出格式"], ["OFL", "免费商用"],
+  ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+}
+
+(async function boot() {
+  await loadIndex();
+  document.getElementById("ver").textContent = "v" + INDEX.version;
+  document.getElementById("ver2").textContent = "v" + INDEX.version;
+  for (const id of ["repoLink", "repoBtn"]) document.getElementById(id).href = CONFIG.repo;
+  document.querySelectorAll(".fb-card").forEach(a => { a.href = issueUrl(a.dataset.tpl); a.target = "_blank"; a.rel = "noopener"; });
+  ZONES = zones();
+  const zsel = document.getElementById("zone");
+  for (const row of ZONES.keys()) { const o = document.createElement("option"); o.value = row; o.textContent = zoneLabel(row); zsel.appendChild(o); }
+  zsel.value = parseInt(INDEX.gb2312[INDEX.charset.indexOf(selected)].substr(0, 2), 16) - 0xA0;
+  zsel.onchange = renderGrid;
+  sizeChips(document.getElementById("sizeChips"), testSize, s => { testSize = s; renderTester(); });
+  sizeChips(document.getElementById("sizeChips2"), browseSize, s => { browseSize = s; renderGrid(); renderDetail(); });
+  for (const id of ["text", "scale", "theme", "fullAscii", "cols"]) document.getElementById(id).addEventListener("input", renderTester);
+  document.getElementById("search").addEventListener("keydown", e => { if (e.key === "Enter") doSearch(e.target.value); });
+  document.getElementById("search").addEventListener("input", e => { if ([...e.target.value].length === 1) doSearch(e.target.value); });
+  await renderHero();
+  await renderChanges();
+  await renderTester();
+  await renderSizes();
+  await renderGrid();
+  await renderDetail();
+})();
+</script>
+</body>
+</html>
