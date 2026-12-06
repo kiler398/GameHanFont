@@ -1,5 +1,7 @@
 # GameHanFont
 
+在线预览与下载：<https://kiler398.github.io/GameHanFont/>
+
 **网站：** 在线试字、字符查询与下载见 GitHub Pages（仓库根目录 `index.html`）。
 
 面向复古游戏汉化的中文点阵字库。小尺寸全部使用原生点阵字形，不做矢量缩放。
