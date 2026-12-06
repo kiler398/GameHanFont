@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GameHanFont · 复古游戏汉化点阵字库</title>
-<meta name="description" content="面向复古游戏汉化的中文点阵字库：7 / 8 / 10 / 12 / 16 px，GB2312 一级汉字 + 符号 + 半角英数，提供 TTF、BDF、BIN、TBL、HEX、PNG 图集。">
+<meta name="description" content="面向复古游戏汉化的中文点阵字库：7 / 8 / 10 / 12 / 14 / 16 px、16px 黑体、8×16 窄体与 24×15，GB2312 一级汉字 + 符号 + 半角英数，提供 TTF、BDF、BIN、TBL、HEX、PNG 图集。">
 <style>
   :root {
     --bg: #121214; --panel: #1b1b20; --panel2: #24242b; --line: #33333d;
@@ -143,7 +143,7 @@
   <div class="wrap">
     <h1><canvas id="heroCanvas" aria-label="GameHanFont 复古游戏汉化点阵字库"></canvas></h1>
     <p class="lead">面向复古游戏汉化的中文点阵字库。小尺寸全部使用原生点阵字形，不做矢量缩放；
-      提供 7 / 8 / 10 / 12 / 16 像素五种规格，可直接写回 FC、GB、SFC、MD、GBA、PS1 等平台的游戏字库。</p>
+      提供 7 到 16 像素、黑体、8×16 窄体、24×15 共九种规格，可直接写回 FC、GB、SFC、MD、GBA、PS1 等平台的游戏字库。</p>
     <div class="chips" style="margin-bottom:22px">
       <a class="btn primary" href="#sizes">下载字库</a>
       <a class="btn" href="#tester">在线试字</a>
@@ -155,16 +155,16 @@
 
 <section id="changes">
   <div class="wrap">
-    <h2>本版修正 <span class="ver" id="chVer"></span></h2>
-    <p class="sub">只展示本版改动过的字形，左右 / 上下对比。</p>
+    <h2>修正记录</h2>
+    <p class="sub">只展示改动过的字形，前后对比。</p>
     <div class="panel" style="margin-bottom:16px">
-      <b>8px：笔画粘连的字换成更通透的 7×7 字形</b>
+      <b>v0.2.0 · 8px：笔画粘连的字换成更通透的 7×7 字形</b>
       <div class="ba" id="ba8"></div>
       <span class="sub" id="ba8note"></span>
     </div>
     <div class="grid2">
-      <div class="panel"><b>16px：半角英数改为常规粗细</b><div class="ba-col" id="ba16"></div></div>
-      <div class="panel"><b>12px：满格字形步进 12 → 13px，字不再相连</b><div class="ba-col" id="ba12"></div></div>
+      <div class="panel"><b>v0.2.0 · 16px：半角英数改为常规粗细</b><div class="ba-col" id="ba16"></div></div>
+      <div class="panel"><b>v0.2.5 · 12px：改用自带字距的 11×11 字形，紧密排列不再相碰</b><div class="ba-col" id="ba12"></div></div>
     </div>
   </div>
 </section>
@@ -207,7 +207,7 @@ Press START. Save? [Yes/No]</textarea>
 <section id="browser">
   <div class="wrap">
     <h2>字符查询</h2>
-    <p class="sub">按 GB2312 区浏览，或直接输入要查的字。点击任意字查看五个尺寸的字形、编码与来源。</p>
+    <p class="sub">按 GB2312 区浏览，或直接输入要查的字。点击任意字查看各尺寸的字形、编码与来源。</p>
     <div class="browser">
       <div class="panel">
         <div class="browser-ctrl">
@@ -291,7 +291,8 @@ Press START. Save? [Yes/No]</textarea>
           <li><b>Fusion Pixel</b>（缝合像素）· TakWolf · OFL 1.1</li>
           <li><b>ChillBitmap</b>（寒蝉点阵体）· warren2060 · OFL 1.1</li>
           <li><b>Vonwaon Bitmap</b>（凤凰点阵体）· Haoyu Qiu · CC0 1.0</li>
-          <li><b>GNU Unifont</b> · Roman Czyborra, Paul Hardy 等 · OFL 1.1（16px 半角）</li>
+          <li><b>GNU Unifont</b> · Roman Czyborra, Paul Hardy 等 · OFL 1.1（16px 半角、8×16 符号）</li>
+          <li><b>Noto Sans CJK SC</b>（思源黑体）· Adobe · OFL 1.1（14px / 16px 黑体、24×15）</li>
         </ul>
         <span class="sub">每个字的来源见字符查询，或各尺寸 <code>glyphs/&lt;尺寸&gt;/provenance.tsv</code>。</span>
       </div>
@@ -303,7 +304,7 @@ Press START. Save? [Yes/No]</textarea>
 
 <script>
 const CONFIG = {
-  repo: "https://github.com/kiler398/GameHanFont",
+  repo: "https://github.com/your-name/GameHanFont",   // 部署在 GitHub Pages 时自动识别，其他地方部署再手动改
   dataDir: "site/data/",
   distDir: "dist/",
 };
@@ -315,6 +316,16 @@ const THEMES = {
   nes:   { bg: "#0000a8", fg: "#ffffff", border: "#fcfcfc" },
   paper: { bg: "#f4efe1", fg: "#1d1a14", border: "#c9bfa3" },
 };
+
+(function detectRepo() {
+  const h = location.hostname;
+  if (h.endsWith(".github.io")) {
+    const user = h.slice(0, -".github.io".length);
+    const seg = location.pathname.split("/").filter(Boolean)[0];
+    const name = seg && !seg.includes(".") ? seg : h;
+    CONFIG.repo = `https://github.com/${user}/${name}`;
+  }
+})();
 
 let INDEX = null;
 const FONTS = {};            // id -> {cell, half, full(Uint8Array), halfData, map, halfMap, ...}
@@ -468,7 +479,8 @@ async function renderSizes() {
       <div class="dl">${fileLinks}</div>`;
     host.appendChild(card);
     const lay = layout(f, "勇者斗恶龙 HP 120\n魔王的城堡在北方。", {});
-    drawLayout(card.querySelector("canvas"), f, lay, s.cell[1] <= 8 ? 3 : 2, THEMES.night, 2);
+    const lw = Math.max(...lay.lines.map(l => l.reduce((a, g) => a + g.adv, 0))) + 4;
+    drawLayout(card.querySelector("canvas"), f, lay, Math.max(1, Math.min(3, Math.floor(290 / lw))), THEMES.night, 2);
   }
 }
 
@@ -530,7 +542,7 @@ async function renderDetail() {
     <div class="codes">U+${c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0")} · GB2312 ${gb} · 序号 ${isHalf ? hi + "（半角）" : i}</div>
     <div class="big"><canvas id="bigCanvas"></canvas></div>
     <div class="codes">${browseSize} 来源：${src}</div>
-    <div style="margin:10px 0 4px" class="codes">五个尺寸 1× / 4×</div>
+    <div style="margin:10px 0 4px" class="codes">各尺寸 1× / 4×</div>
     <div class="all" id="allSizes"></div>
     <div style="margin-top:12px" class="codes">${browseSize} 点阵（BIN 字节）</div>
     <code>${hex}</code>
@@ -577,7 +589,6 @@ function paint(cv, glyphs, scale, fg, bg, gapPx = 0) {
 async function renderChanges() {
   let ch;
   try { ch = await (await fetch(CONFIG.dataDir + "changes.json")).json(); } catch (e) { document.getElementById("changes").style.display = "none"; return; }
-  document.getElementById("chVer").textContent = "v" + ch.version;
   const g8 = ch.glyph8, host = document.getElementById("ba8");
   host.innerHTML = "";
   [...g8.chars].forEach((c, i) => {
@@ -599,12 +610,11 @@ async function renderChanges() {
     paint(cv, [...a16.text].map(c => hexGlyph(a16[key][c], a16.w, a16.h)), 2, fg, "#0b0b0d");
     h16.append(t, cv);
   }
-  const f12 = await loadFont("12px"), h12 = document.getElementById("ba12"); h12.innerHTML = "";
-  const gl = [...ch.advance12.text].map(c => glyph(f12, c, false));
-  for (const [lab, adv, fg, cls] of [["步进 " + ch.advance12.before + " px", ch.advance12.before, "#9e9aa6", ""], ["步进 " + ch.advance12.after + " px", ch.advance12.after, "#ffffff", " new"]]) {
+  const g12 = ch.glyph12, h12 = document.getElementById("ba12"); h12.innerHTML = "";
+  for (const [lab, key, fg, cls] of [["v0.2.4 · 满格字形，紧挨着排会相碰", "old", "#9e9aa6", ""], ["v0.2.5 · 11×11 字面，右侧自带 1 像素字距", "new", "#ffffff", " new"]]) {
     const t = document.createElement("span"); t.className = "tag" + cls; t.textContent = lab;
     const cv = document.createElement("canvas");
-    paint(cv, gl, 2, fg, "#0b0b0d", adv - 12);
+    paint(cv, g12[key].map(h => hexGlyph(h, g12.w, g12.h)), 2, fg, "#0b0b0d");
     h12.append(t, cv);
   }
 }
@@ -619,7 +629,7 @@ async function renderHero() {
   const st = document.getElementById("stats");
   const total = INDEX.sizes.length;
   st.innerHTML = [
-    [total, "种规格（7–16 px）"], [INDEX.charset.length, "个全角字 / 每规格"], [INDEX.halfCharset.length, "个半角英数"], [7, "种输出格式"], ["OFL", "免费商用"],
+    [total, "种规格"], [INDEX.charset.length, "个全角字 / 每规格"], [INDEX.halfCharset.length, "个半角英数"], [7, "种输出格式"], ["OFL", "免费商用"],
   ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 }
 

@@ -1,6 +1,6 @@
 {
  "name": "GameHanFont 12px",
- "version": "0.2.2",
+ "version": "0.2.5",
  "license": "OFL-1.1",
  "fullwidth": {
   "cell": [
@@ -26,11 +26,11 @@
    "columns": 95
   }
  },
- "ascent": 11,
- "descent": 1,
- "label": "12×12 满格，字距 +1",
+ "ascent": 10,
+ "descent": 2,
+ "label": "11×11 字面 / 12×12 格",
  "advance": {
-  "fullwidth": 13,
+  "fullwidth": 12,
   "halfwidth": 6
  },
  "bin": "1bpp, row-major, MSB = leftmost pixel, each row padded to whole bytes, no header",

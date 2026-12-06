@@ -1,0 +1,4533 @@
+char	codepoint	base
+　	U+3000	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+、	U+3001	GNU Unifont
+。	U+3002	GNU Unifont
+·	U+00B7	GNU Unifont
+ˉ	U+02C9	GNU Unifont
+ˇ	U+02C7	GNU Unifont
+¨	U+00A8	GNU Unifont
+〃	U+3003	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+々	U+3005	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+—	U+2014	GNU Unifont
+～	U+FF5E	GNU Unifont
+‖	U+2016	GNU Unifont
+…	U+2026	GNU Unifont
+‘	U+2018	GNU Unifont
+’	U+2019	GNU Unifont
+“	U+201C	GNU Unifont
+”	U+201D	GNU Unifont
+〔	U+3014	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+〕	U+3015	GNU Unifont
+〈	U+3008	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+〉	U+3009	GNU Unifont
+《	U+300A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+》	U+300B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+「	U+300C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+」	U+300D	GNU Unifont
+『	U+300E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+』	U+300F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+〖	U+3016	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+〗	U+3017	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+【	U+3010	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+】	U+3011	GNU Unifont
+±	U+00B1	GNU Unifont
+×	U+00D7	GNU Unifont
+÷	U+00F7	GNU Unifont
+∶	U+2236	GNU Unifont
+∧	U+2227	GNU Unifont
+∨	U+2228	GNU Unifont
+∑	U+2211	GNU Unifont
+∏	U+220F	GNU Unifont
+∪	U+222A	GNU Unifont
+∩	U+2229	GNU Unifont
+∈	U+2208	GNU Unifont
+∷	U+2237	GNU Unifont
+√	U+221A	GNU Unifont
+⊥	U+22A5	GNU Unifont
+∥	U+2225	GNU Unifont
+∠	U+2220	GNU Unifont
+⌒	U+2312	GNU Unifont
+⊙	U+2299	GNU Unifont
+∫	U+222B	GNU Unifont
+∮	U+222E	GNU Unifont
+≡	U+2261	GNU Unifont
+≌	U+224C	GNU Unifont
+≈	U+2248	GNU Unifont
+∽	U+223D	GNU Unifont
+∝	U+221D	GNU Unifont
+≠	U+2260	GNU Unifont
+≮	U+226E	GNU Unifont
+≯	U+226F	GNU Unifont
+≤	U+2264	GNU Unifont
+≥	U+2265	GNU Unifont
+∞	U+221E	GNU Unifont
+∵	U+2235	GNU Unifont
+∴	U+2234	GNU Unifont
+♂	U+2642	GNU Unifont
+♀	U+2640	GNU Unifont
+°	U+00B0	GNU Unifont
+′	U+2032	GNU Unifont
+″	U+2033	GNU Unifont
+℃	U+2103	GNU Unifont
+＄	U+FF04	GNU Unifont
+¤	U+00A4	GNU Unifont
+￠	U+FFE0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+￡	U+FFE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+‰	U+2030	GNU Unifont
+§	U+00A7	GNU Unifont
+№	U+2116	GNU Unifont
+☆	U+2606	GNU Unifont
+★	U+2605	GNU Unifont
+○	U+25CB	GNU Unifont
+●	U+25CF	GNU Unifont
+◎	U+25CE	GNU Unifont
+◇	U+25C7	GNU Unifont
+◆	U+25C6	GNU Unifont
+□	U+25A1	GNU Unifont
+■	U+25A0	GNU Unifont
+△	U+25B3	GNU Unifont
+▲	U+25B2	GNU Unifont
+※	U+203B	GNU Unifont
+→	U+2192	GNU Unifont
+←	U+2190	GNU Unifont
+↑	U+2191	GNU Unifont
+↓	U+2193	GNU Unifont
+〓	U+3013	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒈	U+2488	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒉	U+2489	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒊	U+248A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒋	U+248B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒌	U+248C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒍	U+248D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒎	U+248E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒏	U+248F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒐	U+2490	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒑	U+2491	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒒	U+2492	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒓	U+2493	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒔	U+2494	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒕	U+2495	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒖	U+2496	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒗	U+2497	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒘	U+2498	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒙	U+2499	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒚	U+249A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒛	U+249B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑴	U+2474	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑵	U+2475	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑶	U+2476	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑷	U+2477	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑸	U+2478	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑹	U+2479	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑺	U+247A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑻	U+247B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑼	U+247C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑽	U+247D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑾	U+247E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑿	U+247F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒀	U+2480	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒁	U+2481	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒂	U+2482	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒃	U+2483	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒄	U+2484	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒅	U+2485	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒆	U+2486	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⒇	U+2487	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+①	U+2460	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+②	U+2461	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+③	U+2462	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+④	U+2463	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑤	U+2464	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑥	U+2465	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑦	U+2466	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑧	U+2467	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑨	U+2468	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+⑩	U+2469	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈠	U+3220	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈡	U+3221	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈢	U+3222	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈣	U+3223	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈤	U+3224	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈥	U+3225	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈦	U+3226	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈧	U+3227	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈨	U+3228	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+㈩	U+3229	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+Ⅰ	U+2160	GNU Unifont
+Ⅱ	U+2161	GNU Unifont
+Ⅲ	U+2162	GNU Unifont
+Ⅳ	U+2163	GNU Unifont
+Ⅴ	U+2164	GNU Unifont
+Ⅵ	U+2165	GNU Unifont
+Ⅶ	U+2166	GNU Unifont
+Ⅷ	U+2167	GNU Unifont
+Ⅸ	U+2168	GNU Unifont
+Ⅹ	U+2169	GNU Unifont
+Ⅺ	U+216A	GNU Unifont
+Ⅻ	U+216B	GNU Unifont
+！	U+FF01	GNU Unifont
+＂	U+FF02	GNU Unifont
+＃	U+FF03	GNU Unifont
+￥	U+FFE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+％	U+FF05	GNU Unifont
+＆	U+FF06	GNU Unifont
+＇	U+FF07	GNU Unifont
+（	U+FF08	GNU Unifont
+）	U+FF09	GNU Unifont
+＊	U+FF0A	GNU Unifont
+＋	U+FF0B	GNU Unifont
+，	U+FF0C	GNU Unifont
+－	U+FF0D	GNU Unifont
+．	U+FF0E	GNU Unifont
+／	U+FF0F	GNU Unifont
+０	U+FF10	GNU Unifont
+１	U+FF11	GNU Unifont
+２	U+FF12	GNU Unifont
+３	U+FF13	GNU Unifont
+４	U+FF14	GNU Unifont
+５	U+FF15	GNU Unifont
+６	U+FF16	GNU Unifont
+７	U+FF17	GNU Unifont
+８	U+FF18	GNU Unifont
+９	U+FF19	GNU Unifont
+：	U+FF1A	GNU Unifont
+；	U+FF1B	GNU Unifont
+＜	U+FF1C	GNU Unifont
+＝	U+FF1D	GNU Unifont
+＞	U+FF1E	GNU Unifont
+？	U+FF1F	GNU Unifont
+＠	U+FF20	GNU Unifont
+Ａ	U+FF21	GNU Unifont
+Ｂ	U+FF22	GNU Unifont
+Ｃ	U+FF23	GNU Unifont
+Ｄ	U+FF24	GNU Unifont
+Ｅ	U+FF25	GNU Unifont
+Ｆ	U+FF26	GNU Unifont
+Ｇ	U+FF27	GNU Unifont
+Ｈ	U+FF28	GNU Unifont
+Ｉ	U+FF29	GNU Unifont
+Ｊ	U+FF2A	GNU Unifont
+Ｋ	U+FF2B	GNU Unifont
+Ｌ	U+FF2C	GNU Unifont
+Ｍ	U+FF2D	GNU Unifont
+Ｎ	U+FF2E	GNU Unifont
+Ｏ	U+FF2F	GNU Unifont
+Ｐ	U+FF30	GNU Unifont
+Ｑ	U+FF31	GNU Unifont
+Ｒ	U+FF32	GNU Unifont
+Ｓ	U+FF33	GNU Unifont
+Ｔ	U+FF34	GNU Unifont
+Ｕ	U+FF35	GNU Unifont
+Ｖ	U+FF36	GNU Unifont
+Ｗ	U+FF37	GNU Unifont
+Ｘ	U+FF38	GNU Unifont
+Ｙ	U+FF39	GNU Unifont
+Ｚ	U+FF3A	GNU Unifont
+［	U+FF3B	GNU Unifont
+＼	U+FF3C	GNU Unifont
+］	U+FF3D	GNU Unifont
+＾	U+FF3E	GNU Unifont
+＿	U+FF3F	GNU Unifont
+｀	U+FF40	GNU Unifont
+ａ	U+FF41	GNU Unifont
+ｂ	U+FF42	GNU Unifont
+ｃ	U+FF43	GNU Unifont
+ｄ	U+FF44	GNU Unifont
+ｅ	U+FF45	GNU Unifont
+ｆ	U+FF46	GNU Unifont
+ｇ	U+FF47	GNU Unifont
+ｈ	U+FF48	GNU Unifont
+ｉ	U+FF49	GNU Unifont
+ｊ	U+FF4A	GNU Unifont
+ｋ	U+FF4B	GNU Unifont
+ｌ	U+FF4C	GNU Unifont
+ｍ	U+FF4D	GNU Unifont
+ｎ	U+FF4E	GNU Unifont
+ｏ	U+FF4F	GNU Unifont
+ｐ	U+FF50	GNU Unifont
+ｑ	U+FF51	GNU Unifont
+ｒ	U+FF52	GNU Unifont
+ｓ	U+FF53	GNU Unifont
+ｔ	U+FF54	GNU Unifont
+ｕ	U+FF55	GNU Unifont
+ｖ	U+FF56	GNU Unifont
+ｗ	U+FF57	GNU Unifont
+ｘ	U+FF58	GNU Unifont
+ｙ	U+FF59	GNU Unifont
+ｚ	U+FF5A	GNU Unifont
+｛	U+FF5B	GNU Unifont
+｜	U+FF5C	GNU Unifont
+｝	U+FF5D	GNU Unifont
+￣	U+FFE3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぁ	U+3041	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+あ	U+3042	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぃ	U+3043	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+い	U+3044	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぅ	U+3045	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+う	U+3046	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぇ	U+3047	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+え	U+3048	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぉ	U+3049	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+お	U+304A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+か	U+304B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+が	U+304C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+き	U+304D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぎ	U+304E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+く	U+304F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぐ	U+3050	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+け	U+3051	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+げ	U+3052	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+こ	U+3053	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ご	U+3054	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+さ	U+3055	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ざ	U+3056	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+し	U+3057	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+じ	U+3058	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+す	U+3059	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ず	U+305A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+せ	U+305B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぜ	U+305C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+そ	U+305D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぞ	U+305E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+た	U+305F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+だ	U+3060	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ち	U+3061	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぢ	U+3062	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+っ	U+3063	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+つ	U+3064	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+づ	U+3065	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+て	U+3066	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+で	U+3067	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+と	U+3068	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ど	U+3069	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+な	U+306A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+に	U+306B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぬ	U+306C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ね	U+306D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+の	U+306E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+は	U+306F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ば	U+3070	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぱ	U+3071	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ひ	U+3072	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+び	U+3073	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぴ	U+3074	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ふ	U+3075	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぶ	U+3076	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぷ	U+3077	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+へ	U+3078	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+べ	U+3079	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぺ	U+307A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ほ	U+307B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぼ	U+307C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ぽ	U+307D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ま	U+307E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+み	U+307F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+む	U+3080	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+め	U+3081	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+も	U+3082	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゃ	U+3083	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+や	U+3084	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゅ	U+3085	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゆ	U+3086	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ょ	U+3087	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+よ	U+3088	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ら	U+3089	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+り	U+308A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+る	U+308B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+れ	U+308C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ろ	U+308D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゎ	U+308E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+わ	U+308F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゐ	U+3090	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゑ	U+3091	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+を	U+3092	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ん	U+3093	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ァ	U+30A1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ア	U+30A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ィ	U+30A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+イ	U+30A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゥ	U+30A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ウ	U+30A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ェ	U+30A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+エ	U+30A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ォ	U+30A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+オ	U+30AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+カ	U+30AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ガ	U+30AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+キ	U+30AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ギ	U+30AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ク	U+30AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+グ	U+30B0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ケ	U+30B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゲ	U+30B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+コ	U+30B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゴ	U+30B4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+サ	U+30B5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ザ	U+30B6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+シ	U+30B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ジ	U+30B8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ス	U+30B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ズ	U+30BA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+セ	U+30BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゼ	U+30BC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ソ	U+30BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ゾ	U+30BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+タ	U+30BF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ダ	U+30C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+チ	U+30C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヂ	U+30C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ッ	U+30C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ツ	U+30C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヅ	U+30C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+テ	U+30C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+デ	U+30C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ト	U+30C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ド	U+30C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ナ	U+30CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ニ	U+30CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヌ	U+30CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ネ	U+30CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ノ	U+30CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ハ	U+30CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+バ	U+30D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+パ	U+30D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヒ	U+30D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ビ	U+30D3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ピ	U+30D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+フ	U+30D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ブ	U+30D6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+プ	U+30D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヘ	U+30D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ベ	U+30D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ペ	U+30DA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ホ	U+30DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ボ	U+30DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ポ	U+30DD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+マ	U+30DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ミ	U+30DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ム	U+30E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+メ	U+30E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+モ	U+30E2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ャ	U+30E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヤ	U+30E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ュ	U+30E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ユ	U+30E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ョ	U+30E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヨ	U+30E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ラ	U+30E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+リ	U+30EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ル	U+30EB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+レ	U+30EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ロ	U+30ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヮ	U+30EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ワ	U+30EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヰ	U+30F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヱ	U+30F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヲ	U+30F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ン	U+30F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヴ	U+30F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヵ	U+30F5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ヶ	U+30F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+Α	U+0391	GNU Unifont
+Β	U+0392	GNU Unifont
+Γ	U+0393	GNU Unifont
+Δ	U+0394	GNU Unifont
+Ε	U+0395	GNU Unifont
+Ζ	U+0396	GNU Unifont
+Η	U+0397	GNU Unifont
+Θ	U+0398	GNU Unifont
+Ι	U+0399	GNU Unifont
+Κ	U+039A	GNU Unifont
+Λ	U+039B	GNU Unifont
+Μ	U+039C	GNU Unifont
+Ν	U+039D	GNU Unifont
+Ξ	U+039E	GNU Unifont
+Ο	U+039F	GNU Unifont
+Π	U+03A0	GNU Unifont
+Ρ	U+03A1	GNU Unifont
+Σ	U+03A3	GNU Unifont
+Τ	U+03A4	GNU Unifont
+Υ	U+03A5	GNU Unifont
+Φ	U+03A6	GNU Unifont
+Χ	U+03A7	GNU Unifont
+Ψ	U+03A8	GNU Unifont
+Ω	U+03A9	GNU Unifont
+α	U+03B1	GNU Unifont
+β	U+03B2	GNU Unifont
+γ	U+03B3	GNU Unifont
+δ	U+03B4	GNU Unifont
+ε	U+03B5	GNU Unifont
+ζ	U+03B6	GNU Unifont
+η	U+03B7	GNU Unifont
+θ	U+03B8	GNU Unifont
+ι	U+03B9	GNU Unifont
+κ	U+03BA	GNU Unifont
+λ	U+03BB	GNU Unifont
+μ	U+03BC	GNU Unifont
+ν	U+03BD	GNU Unifont
+ξ	U+03BE	GNU Unifont
+ο	U+03BF	GNU Unifont
+π	U+03C0	GNU Unifont
+ρ	U+03C1	GNU Unifont
+σ	U+03C3	GNU Unifont
+τ	U+03C4	GNU Unifont
+υ	U+03C5	GNU Unifont
+φ	U+03C6	GNU Unifont
+χ	U+03C7	GNU Unifont
+ψ	U+03C8	GNU Unifont
+ω	U+03C9	GNU Unifont
+А	U+0410	GNU Unifont
+Б	U+0411	GNU Unifont
+В	U+0412	GNU Unifont
+Г	U+0413	GNU Unifont
+Д	U+0414	GNU Unifont
+Е	U+0415	GNU Unifont
+Ё	U+0401	GNU Unifont
+Ж	U+0416	GNU Unifont
+З	U+0417	GNU Unifont
+И	U+0418	GNU Unifont
+Й	U+0419	GNU Unifont
+К	U+041A	GNU Unifont
+Л	U+041B	GNU Unifont
+М	U+041C	GNU Unifont
+Н	U+041D	GNU Unifont
+О	U+041E	GNU Unifont
+П	U+041F	GNU Unifont
+Р	U+0420	GNU Unifont
+С	U+0421	GNU Unifont
+Т	U+0422	GNU Unifont
+У	U+0423	GNU Unifont
+Ф	U+0424	GNU Unifont
+Х	U+0425	GNU Unifont
+Ц	U+0426	GNU Unifont
+Ч	U+0427	GNU Unifont
+Ш	U+0428	GNU Unifont
+Щ	U+0429	GNU Unifont
+Ъ	U+042A	GNU Unifont
+Ы	U+042B	GNU Unifont
+Ь	U+042C	GNU Unifont
+Э	U+042D	GNU Unifont
+Ю	U+042E	GNU Unifont
+Я	U+042F	GNU Unifont
+а	U+0430	GNU Unifont
+б	U+0431	GNU Unifont
+в	U+0432	GNU Unifont
+г	U+0433	GNU Unifont
+д	U+0434	GNU Unifont
+е	U+0435	GNU Unifont
+ё	U+0451	GNU Unifont
+ж	U+0436	GNU Unifont
+з	U+0437	GNU Unifont
+и	U+0438	GNU Unifont
+й	U+0439	GNU Unifont
+к	U+043A	GNU Unifont
+л	U+043B	GNU Unifont
+м	U+043C	GNU Unifont
+н	U+043D	GNU Unifont
+о	U+043E	GNU Unifont
+п	U+043F	GNU Unifont
+р	U+0440	GNU Unifont
+с	U+0441	GNU Unifont
+т	U+0442	GNU Unifont
+у	U+0443	GNU Unifont
+ф	U+0444	GNU Unifont
+х	U+0445	GNU Unifont
+ц	U+0446	GNU Unifont
+ч	U+0447	GNU Unifont
+ш	U+0448	GNU Unifont
+щ	U+0449	GNU Unifont
+ъ	U+044A	GNU Unifont
+ы	U+044B	GNU Unifont
+ь	U+044C	GNU Unifont
+э	U+044D	GNU Unifont
+ю	U+044E	GNU Unifont
+я	U+044F	GNU Unifont
+ā	U+0101	GNU Unifont
+á	U+00E1	GNU Unifont
+ǎ	U+01CE	GNU Unifont
+à	U+00E0	GNU Unifont
+ē	U+0113	GNU Unifont
+é	U+00E9	GNU Unifont
+ě	U+011B	GNU Unifont
+è	U+00E8	GNU Unifont
+ī	U+012B	GNU Unifont
+í	U+00ED	GNU Unifont
+ǐ	U+01D0	GNU Unifont
+ì	U+00EC	GNU Unifont
+ō	U+014D	GNU Unifont
+ó	U+00F3	GNU Unifont
+ǒ	U+01D2	GNU Unifont
+ò	U+00F2	GNU Unifont
+ū	U+016B	GNU Unifont
+ú	U+00FA	GNU Unifont
+ǔ	U+01D4	GNU Unifont
+ù	U+00F9	GNU Unifont
+ǖ	U+01D6	GNU Unifont
+ǘ	U+01D8	GNU Unifont
+ǚ	U+01DA	GNU Unifont
+ǜ	U+01DC	GNU Unifont
+ü	U+00FC	GNU Unifont
+ê	U+00EA	GNU Unifont
+ㄅ	U+3105	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄆ	U+3106	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄇ	U+3107	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄈ	U+3108	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄉ	U+3109	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄊ	U+310A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄋ	U+310B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄌ	U+310C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄍ	U+310D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄎ	U+310E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄏ	U+310F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄐ	U+3110	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄑ	U+3111	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄒ	U+3112	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄓ	U+3113	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄔ	U+3114	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄕ	U+3115	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄖ	U+3116	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄗ	U+3117	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄘ	U+3118	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄙ	U+3119	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄚ	U+311A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄛ	U+311B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄜ	U+311C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄝ	U+311D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄞ	U+311E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄟ	U+311F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄠ	U+3120	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄡ	U+3121	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄢ	U+3122	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄣ	U+3123	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄤ	U+3124	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄥ	U+3125	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄦ	U+3126	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄧ	U+3127	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄨ	U+3128	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ㄩ	U+3129	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+─	U+2500	GNU Unifont
+━	U+2501	GNU Unifont
+│	U+2502	GNU Unifont
+┃	U+2503	GNU Unifont
+┄	U+2504	GNU Unifont
+┅	U+2505	GNU Unifont
+┆	U+2506	GNU Unifont
+┇	U+2507	GNU Unifont
+┈	U+2508	GNU Unifont
+┉	U+2509	GNU Unifont
+┊	U+250A	GNU Unifont
+┋	U+250B	GNU Unifont
+┌	U+250C	GNU Unifont
+┍	U+250D	GNU Unifont
+┎	U+250E	GNU Unifont
+┏	U+250F	GNU Unifont
+┐	U+2510	GNU Unifont
+┑	U+2511	GNU Unifont
+┒	U+2512	GNU Unifont
+┓	U+2513	GNU Unifont
+└	U+2514	GNU Unifont
+┕	U+2515	GNU Unifont
+┖	U+2516	GNU Unifont
+┗	U+2517	GNU Unifont
+┘	U+2518	GNU Unifont
+┙	U+2519	GNU Unifont
+┚	U+251A	GNU Unifont
+┛	U+251B	GNU Unifont
+├	U+251C	GNU Unifont
+┝	U+251D	GNU Unifont
+┞	U+251E	GNU Unifont
+┟	U+251F	GNU Unifont
+┠	U+2520	GNU Unifont
+┡	U+2521	GNU Unifont
+┢	U+2522	GNU Unifont
+┣	U+2523	GNU Unifont
+┤	U+2524	GNU Unifont
+┥	U+2525	GNU Unifont
+┦	U+2526	GNU Unifont
+┧	U+2527	GNU Unifont
+┨	U+2528	GNU Unifont
+┩	U+2529	GNU Unifont
+┪	U+252A	GNU Unifont
+┫	U+252B	GNU Unifont
+┬	U+252C	GNU Unifont
+┭	U+252D	GNU Unifont
+┮	U+252E	GNU Unifont
+┯	U+252F	GNU Unifont
+┰	U+2530	GNU Unifont
+┱	U+2531	GNU Unifont
+┲	U+2532	GNU Unifont
+┳	U+2533	GNU Unifont
+┴	U+2534	GNU Unifont
+┵	U+2535	GNU Unifont
+┶	U+2536	GNU Unifont
+┷	U+2537	GNU Unifont
+┸	U+2538	GNU Unifont
+┹	U+2539	GNU Unifont
+┺	U+253A	GNU Unifont
+┻	U+253B	GNU Unifont
+┼	U+253C	GNU Unifont
+┽	U+253D	GNU Unifont
+┾	U+253E	GNU Unifont
+┿	U+253F	GNU Unifont
+╀	U+2540	GNU Unifont
+╁	U+2541	GNU Unifont
+╂	U+2542	GNU Unifont
+╃	U+2543	GNU Unifont
+╄	U+2544	GNU Unifont
+╅	U+2545	GNU Unifont
+╆	U+2546	GNU Unifont
+╇	U+2547	GNU Unifont
+╈	U+2548	GNU Unifont
+╉	U+2549	GNU Unifont
+╊	U+254A	GNU Unifont
+╋	U+254B	GNU Unifont
+啊	U+554A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阿	U+963F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+埃	U+57C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挨	U+6328	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哎	U+54CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唉	U+5509	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哀	U+54C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皑	U+7691	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+癌	U+764C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔼	U+853C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矮	U+77EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+艾	U+827E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碍	U+788D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爱	U+7231	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隘	U+9698	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鞍	U+978D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氨	U+6C28	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+安	U+5B89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俺	U+4FFA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+按	U+6309	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+暗	U+6697	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岸	U+5CB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胺	U+80FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+案	U+6848	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肮	U+80AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昂	U+6602	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盎	U+76CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凹	U+51F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敖	U+6556	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+熬	U+71AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翱	U+7FF1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袄	U+8884	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+傲	U+50B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奥	U+5965	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+懊	U+61CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+澳	U+6FB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芭	U+82AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捌	U+634C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扒	U+6252	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叭	U+53ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吧	U+5427	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笆	U+7B06	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+八	U+516B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疤	U+75A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巴	U+5DF4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拔	U+62D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跋	U+8DCB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+靶	U+9776	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+把	U+628A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耙	U+8019	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坝	U+575D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霸	U+9738	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+罢	U+7F62	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爸	U+7238	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+白	U+767D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柏	U+67CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+百	U+767E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摆	U+6446	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佰	U+4F70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+败	U+8D25	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拜	U+62DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稗	U+7A17	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斑	U+6591	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+班	U+73ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搬	U+642C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扳	U+6273	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+般	U+822C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颁	U+9881	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+板	U+677F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+版	U+7248	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扮	U+626E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拌	U+62CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伴	U+4F34	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓣	U+74E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+半	U+534A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+办	U+529E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绊	U+7ECA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邦	U+90A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帮	U+5E2E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梆	U+6886	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+榜	U+699C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膀	U+8180	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绑	U+7ED1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棒	U+68D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磅	U+78C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚌	U+868C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镑	U+9551	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+傍	U+508D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谤	U+8C24	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苞	U+82DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胞	U+80DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+包	U+5305	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+褒	U+8912	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剥	U+5265	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+薄	U+8584	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雹	U+96F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+保	U+4FDD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堡	U+5821	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饱	U+9971	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宝	U+5B9D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抱	U+62B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+报	U+62A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+暴	U+66B4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豹	U+8C79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鲍	U+9C8D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爆	U+7206	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杯	U+676F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碑	U+7891	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悲	U+60B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卑	U+5351	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+北	U+5317	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辈	U+8F88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+背	U+80CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贝	U+8D1D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钡	U+94A1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倍	U+500D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狈	U+72C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+备	U+5907	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惫	U+60EB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+焙	U+7119	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+被	U+88AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奔	U+5954	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苯	U+82EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+本	U+672C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笨	U+7B28	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+崩	U+5D29	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绷	U+7EF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甭	U+752D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泵	U+6CF5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹦	U+8E66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迸	U+8FF8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逼	U+903C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鼻	U+9F3B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+比	U+6BD4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鄙	U+9119	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笔	U+7B14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彼	U+5F7C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碧	U+78A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蓖	U+84D6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔽	U+853D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毕	U+6BD5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毙	U+6BD9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毖	U+6BD6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+币	U+5E01	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庇	U+5E87	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痹	U+75F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闭	U+95ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敝	U+655D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弊	U+5F0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+必	U+5FC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辟	U+8F9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壁	U+58C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臂	U+81C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+避	U+907F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陛	U+965B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鞭	U+97AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+边	U+8FB9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+编	U+7F16	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贬	U+8D2C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扁	U+6241	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+便	U+4FBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+变	U+53D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卞	U+535E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辨	U+8FA8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辩	U+8FA9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辫	U+8FAB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遍	U+904D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+标	U+6807	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彪	U+5F6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膘	U+8198	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+表	U+8868	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鳖	U+9CD6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+憋	U+618B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+别	U+522B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘪	U+762A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彬	U+5F6C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斌	U+658C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+濒	U+6FD2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滨	U+6EE8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宾	U+5BBE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摈	U+6448	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兵	U+5175	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冰	U+51B0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柄	U+67C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丙	U+4E19	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秉	U+79C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饼	U+997C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炳	U+70B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+病	U+75C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+并	U+5E76	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玻	U+73BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菠	U+83E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+播	U+64AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拨	U+62E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钵	U+94B5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+波	U+6CE2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+博	U+535A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勃	U+52C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搏	U+640F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铂	U+94C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+箔	U+7B94	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伯	U+4F2F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帛	U+5E1B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舶	U+8236	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脖	U+8116	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膊	U+818A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渤	U+6E24	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泊	U+6CCA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驳	U+9A73	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捕	U+6355	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卜	U+535C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哺	U+54FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+补	U+8865	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+埠	U+57E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+不	U+4E0D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+布	U+5E03	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+步	U+6B65	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+簿	U+7C3F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+部	U+90E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怖	U+6016	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+擦	U+64E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猜	U+731C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裁	U+88C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+材	U+6750	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+才	U+624D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+财	U+8D22	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+睬	U+776C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+踩	U+8E29	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+采	U+91C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彩	U+5F69	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菜	U+83DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔡	U+8521	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+餐	U+9910	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+参	U+53C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚕	U+8695	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+残	U+6B8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惭	U+60ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惨	U+60E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灿	U+707F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苍	U+82CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舱	U+8231	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仓	U+4ED3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沧	U+6CA7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+藏	U+85CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+操	U+64CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糙	U+7CD9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+槽	U+69FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曹	U+66F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+草	U+8349	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厕	U+5395	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+策	U+7B56	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侧	U+4FA7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+册	U+518C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+测	U+6D4B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+层	U+5C42	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹭	U+8E6D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+插	U+63D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叉	U+53C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茬	U+832C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茶	U+8336	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+查	U+67E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碴	U+78B4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搽	U+643D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+察	U+5BDF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岔	U+5C94	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+差	U+5DEE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诧	U+8BE7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拆	U+62C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柴	U+67F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豺	U+8C7A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搀	U+6400	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掺	U+63BA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蝉	U+8749	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+馋	U+998B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谗	U+8C17	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缠	U+7F20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铲	U+94F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+产	U+4EA7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阐	U+9610	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颤	U+98A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昌	U+660C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猖	U+7316	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+场	U+573A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尝	U+5C1D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+常	U+5E38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+长	U+957F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+偿	U+507F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肠	U+80A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厂	U+5382	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敞	U+655E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+畅	U+7545	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唱	U+5531	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倡	U+5021	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+超	U+8D85	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抄	U+6284	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钞	U+949E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朝	U+671D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘲	U+5632	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+潮	U+6F6E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巢	U+5DE2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吵	U+5435	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炒	U+7092	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+车	U+8F66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扯	U+626F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撤	U+64A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掣	U+63A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彻	U+5F7B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+澈	U+6F88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郴	U+90F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臣	U+81E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辰	U+8FB0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尘	U+5C18	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晨	U+6668	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忱	U+5FF1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沉	U+6C89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陈	U+9648	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+趁	U+8D81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衬	U+886C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撑	U+6491	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+称	U+79F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+城	U+57CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+橙	U+6A59	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+成	U+6210	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呈	U+5448	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乘	U+4E58	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+程	U+7A0B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惩	U+60E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+澄	U+6F84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诚	U+8BDA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+承	U+627F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逞	U+901E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骋	U+9A8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秤	U+79E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吃	U+5403	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痴	U+75F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+持	U+6301	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匙	U+5319	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+池	U+6C60	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迟	U+8FDF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弛	U+5F1B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驰	U+9A70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耻	U+803B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+齿	U+9F7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侈	U+4F88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尺	U+5C3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赤	U+8D64	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翅	U+7FC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斥	U+65A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炽	U+70BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+充	U+5145	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冲	U+51B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虫	U+866B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+崇	U+5D07	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宠	U+5BA0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抽	U+62BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酬	U+916C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+畴	U+7574	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+踌	U+8E0C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稠	U+7A20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+愁	U+6101	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筹	U+7B79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仇	U+4EC7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绸	U+7EF8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞅	U+7785	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丑	U+4E11	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臭	U+81ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+初	U+521D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+出	U+51FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+橱	U+6A71	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厨	U+53A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+躇	U+8E87	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锄	U+9504	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雏	U+96CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滁	U+6EC1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+除	U+9664	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+楚	U+695A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+础	U+7840	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+储	U+50A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矗	U+77D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搐	U+6410	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+触	U+89E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+处	U+5904	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揣	U+63E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+川	U+5DDD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+穿	U+7A7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+椽	U+693D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+传	U+4F20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+船	U+8239	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喘	U+5598	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+串	U+4E32	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疮	U+75AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窗	U+7A97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幢	U+5E62	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+床	U+5E8A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闯	U+95EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+创	U+521B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吹	U+5439	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炊	U+708A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捶	U+6376	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锤	U+9524	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垂	U+5782	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+春	U+6625	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+椿	U+693F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+醇	U+9187	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唇	U+5507	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淳	U+6DF3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纯	U+7EAF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蠢	U+8822	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戳	U+6233	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绰	U+7EF0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疵	U+75B5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茨	U+8328	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磁	U+78C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雌	U+96CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辞	U+8F9E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慈	U+6148	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓷	U+74F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+词	U+8BCD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+此	U+6B64	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刺	U+523A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赐	U+8D50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+次	U+6B21	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+聪	U+806A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+葱	U+8471	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+囱	U+56F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匆	U+5306	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+从	U+4ECE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丛	U+4E1B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凑	U+51D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粗	U+7C97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+醋	U+918B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+簇	U+7C07	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+促	U+4FC3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹿	U+8E7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篡	U+7BE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窜	U+7A9C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摧	U+6467	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+崔	U+5D14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+催	U+50AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脆	U+8106	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘁	U+7601	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粹	U+7CB9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淬	U+6DEC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翠	U+7FE0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+村	U+6751	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+存	U+5B58	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寸	U+5BF8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磋	U+78CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撮	U+64AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搓	U+6413	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+措	U+63AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挫	U+632B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+错	U+9519	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搭	U+642D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+达	U+8FBE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+答	U+7B54	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘩	U+7629	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+打	U+6253	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+大	U+5927	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呆	U+5446	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+歹	U+6B79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+傣	U+50A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戴	U+6234	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+带	U+5E26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殆	U+6B86	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+代	U+4EE3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贷	U+8D37	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袋	U+888B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+待	U+5F85	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逮	U+902E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怠	U+6020	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耽	U+803D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+担	U+62C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丹	U+4E39	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+单	U+5355	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郸	U+90F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掸	U+63B8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胆	U+80C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旦	U+65E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氮	U+6C2E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+但	U+4F46	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惮	U+60EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淡	U+6DE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诞	U+8BDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弹	U+5F39	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛋	U+86CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+当	U+5F53	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挡	U+6321	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+党	U+515A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荡	U+8361	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+档	U+6863	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刀	U+5200	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捣	U+6363	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹈	U+8E48	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倒	U+5012	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岛	U+5C9B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祷	U+7977	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+导	U+5BFC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+到	U+5230	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稻	U+7A3B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悼	U+60BC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+道	U+9053	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盗	U+76D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+德	U+5FB7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+得	U+5F97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+的	U+7684	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹬	U+8E6C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灯	U+706F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+登	U+767B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+等	U+7B49	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞪	U+77AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凳	U+51F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邓	U+9093	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堤	U+5824	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+低	U+4F4E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滴	U+6EF4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迪	U+8FEA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敌	U+654C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笛	U+7B1B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狄	U+72C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涤	U+6DA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翟	U+7FDF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嫡	U+5AE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抵	U+62B5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+底	U+5E95	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+地	U+5730	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蒂	U+8482	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+第	U+7B2C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帝	U+5E1D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弟	U+5F1F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+递	U+9012	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缔	U+7F14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颠	U+98A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掂	U+6382	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滇	U+6EC7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碘	U+7898	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+点	U+70B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+典	U+5178	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+靛	U+975B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垫	U+57AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+电	U+7535	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佃	U+4F43	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甸	U+7538	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+店	U+5E97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惦	U+60E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奠	U+5960	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淀	U+6DC0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殿	U+6BBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碉	U+7889	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叼	U+53FC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雕	U+96D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凋	U+51CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刁	U+5201	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掉	U+6389	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吊	U+540A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钓	U+9493	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+调	U+8C03	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跌	U+8DCC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爹	U+7239	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碟	U+789F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蝶	U+8776	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迭	U+8FED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谍	U+8C0D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叠	U+53E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丁	U+4E01	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盯	U+76EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叮	U+53EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钉	U+9489	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+顶	U+9876	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鼎	U+9F0E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锭	U+952D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+定	U+5B9A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+订	U+8BA2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丢	U+4E22	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+东	U+4E1C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冬	U+51AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+董	U+8463	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+懂	U+61C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+动	U+52A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栋	U+680B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侗	U+4F97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恫	U+606B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冻	U+51BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洞	U+6D1E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兜	U+515C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抖	U+6296	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斗	U+6597	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陡	U+9661	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豆	U+8C46	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逗	U+9017	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痘	U+75D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+都	U+90FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+督	U+7763	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毒	U+6BD2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+犊	U+728A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+独	U+72EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+读	U+8BFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堵	U+5835	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+睹	U+7779	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赌	U+8D4C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杜	U+675C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镀	U+9540	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肚	U+809A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+度	U+5EA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渡	U+6E21	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妒	U+5992	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+端	U+7AEF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+短	U+77ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锻	U+953B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+段	U+6BB5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+断	U+65AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缎	U+7F0E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堆	U+5806	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兑	U+5151	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+队	U+961F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+对	U+5BF9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+墩	U+58A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吨	U+5428	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹲	U+8E72	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敦	U+6566	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+顿	U+987F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+囤	U+56E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钝	U+949D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盾	U+76FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遁	U+9041	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掇	U+6387	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哆	U+54C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+多	U+591A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夺	U+593A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垛	U+579B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+躲	U+8EB2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朵	U+6735	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跺	U+8DFA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舵	U+8235	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剁	U+5241	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惰	U+60F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堕	U+5815	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛾	U+86FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峨	U+5CE8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鹅	U+9E45	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俄	U+4FC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+额	U+989D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讹	U+8BB9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娥	U+5A25	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恶	U+6076	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厄	U+5384	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扼	U+627C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遏	U+904F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鄂	U+9102	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饿	U+997F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恩	U+6069	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+而	U+800C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+儿	U+513F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耳	U+8033	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尔	U+5C14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饵	U+9975	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洱	U+6D31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+二	U+4E8C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贰	U+8D30	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+发	U+53D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+罚	U+7F5A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筏	U+7B4F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伐	U+4F10	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乏	U+4E4F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阀	U+9600	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+法	U+6CD5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+珐	U+73D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+藩	U+85E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帆	U+5E06	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+番	U+756A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翻	U+7FFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+樊	U+6A0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矾	U+77FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钒	U+9492	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+繁	U+7E41	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凡	U+51E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烦	U+70E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+反	U+53CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+返	U+8FD4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+范	U+8303	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贩	U+8D29	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+犯	U+72AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饭	U+996D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泛	U+6CDB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坊	U+574A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芳	U+82B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+方	U+65B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肪	U+80AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+房	U+623F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+防	U+9632	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妨	U+59A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仿	U+4EFF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+访	U+8BBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纺	U+7EBA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+放	U+653E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菲	U+83F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+非	U+975E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啡	U+5561	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+飞	U+98DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肥	U+80A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匪	U+532A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诽	U+8BFD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吠	U+5420	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肺	U+80BA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+废	U+5E9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沸	U+6CB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+费	U+8D39	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芬	U+82AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酚	U+915A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吩	U+5429	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氛	U+6C1B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+分	U+5206	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纷	U+7EB7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坟	U+575F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+焚	U+711A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汾	U+6C7E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粉	U+7C89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奋	U+594B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+份	U+4EFD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忿	U+5FFF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+愤	U+6124	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粪	U+7CAA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丰	U+4E30	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+封	U+5C01	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枫	U+67AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜂	U+8702	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峰	U+5CF0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锋	U+950B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+风	U+98CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疯	U+75AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烽	U+70FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逢	U+9022	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冯	U+51AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缝	U+7F1D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讽	U+8BBD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奉	U+5949	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凤	U+51E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佛	U+4F5B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+否	U+5426	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夫	U+592B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敷	U+6577	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肤	U+80A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孵	U+5B75	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扶	U+6276	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拂	U+62C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辐	U+8F90	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幅	U+5E45	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氟	U+6C1F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+符	U+7B26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伏	U+4F0F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俘	U+4FD8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+服	U+670D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浮	U+6D6E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涪	U+6DAA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+福	U+798F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袱	U+88B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弗	U+5F17	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甫	U+752B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抚	U+629A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辅	U+8F85	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俯	U+4FEF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+釜	U+91DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斧	U+65A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脯	U+812F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腑	U+8151	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+府	U+5E9C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腐	U+8150	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赴	U+8D74	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+副	U+526F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+覆	U+8986	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赋	U+8D4B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+复	U+590D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+傅	U+5085	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+付	U+4ED8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阜	U+961C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+父	U+7236	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腹	U+8179	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+负	U+8D1F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+富	U+5BCC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讣	U+8BA3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+附	U+9644	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妇	U+5987	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缚	U+7F1A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咐	U+5490	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+噶	U+5676	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘎	U+560E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+该	U+8BE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+改	U+6539	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+概	U+6982	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钙	U+9499	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盖	U+76D6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溉	U+6E89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+干	U+5E72	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甘	U+7518	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杆	U+6746	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柑	U+67D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+竿	U+7AFF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肝	U+809D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赶	U+8D76	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+感	U+611F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秆	U+79C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敢	U+6562	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赣	U+8D63	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冈	U+5188	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刚	U+521A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钢	U+94A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缸	U+7F38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肛	U+809B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纲	U+7EB2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岗	U+5C97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+港	U+6E2F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杠	U+6760	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篙	U+7BD9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皋	U+768B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+高	U+9AD8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膏	U+818F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羔	U+7F94	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糕	U+7CD5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搞	U+641E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镐	U+9550	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稿	U+7A3F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+告	U+544A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哥	U+54E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+歌	U+6B4C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搁	U+6401	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戈	U+6208	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸽	U+9E3D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胳	U+80F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疙	U+7599	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+割	U+5272	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+革	U+9769	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+葛	U+845B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+格	U+683C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛤	U+86E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阁	U+9601	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隔	U+9694	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铬	U+94EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+个	U+4E2A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+各	U+5404	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+给	U+7ED9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+根	U+6839	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跟	U+8DDF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耕	U+8015	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+更	U+66F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庚	U+5E9A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羹	U+7FB9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+埂	U+57C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耿	U+803F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梗	U+6897	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+工	U+5DE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+攻	U+653B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+功	U+529F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恭	U+606D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+龚	U+9F9A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+供	U+4F9B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+躬	U+8EAC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+公	U+516C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宫	U+5BAB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弓	U+5F13	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巩	U+5DE9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汞	U+6C5E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拱	U+62F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贡	U+8D21	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+共	U+5171	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钩	U+94A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勾	U+52FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沟	U+6C9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苟	U+82DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狗	U+72D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垢	U+57A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+构	U+6784	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+购	U+8D2D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+够	U+591F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辜	U+8F9C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菇	U+83C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咕	U+5495	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+箍	U+7B8D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+估	U+4F30	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沽	U+6CBD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孤	U+5B64	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姑	U+59D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鼓	U+9F13	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+古	U+53E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛊	U+86CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骨	U+9AA8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谷	U+8C37	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+股	U+80A1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+故	U+6545	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+顾	U+987E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+固	U+56FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雇	U+96C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刮	U+522E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓜	U+74DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剐	U+5250	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寡	U+5BE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挂	U+6302	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+褂	U+8902	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乖	U+4E56	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拐	U+62D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怪	U+602A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棺	U+68FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+关	U+5173	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+官	U+5B98	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冠	U+51A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+观	U+89C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+管	U+7BA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+馆	U+9986	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+罐	U+7F50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惯	U+60EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灌	U+704C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贯	U+8D2F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+光	U+5149	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+广	U+5E7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逛	U+901B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瑰	U+7470	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+规	U+89C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+圭	U+572D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硅	U+7845	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+归	U+5F52	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+龟	U+9F9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闺	U+95FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轨	U+8F68	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鬼	U+9B3C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诡	U+8BE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+癸	U+7678	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桂	U+6842	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柜	U+67DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跪	U+8DEA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贵	U+8D35	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刽	U+523D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辊	U+8F8A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滚	U+6EDA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棍	U+68CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锅	U+9505	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郭	U+90ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+国	U+56FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+果	U+679C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裹	U+88F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+过	U+8FC7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哈	U+54C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骸	U+9AB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孩	U+5B69	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+海	U+6D77	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氦	U+6C26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亥	U+4EA5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+害	U+5BB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骇	U+9A87	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酣	U+9163	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+憨	U+61A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邯	U+90AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+韩	U+97E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+含	U+542B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涵	U+6DB5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寒	U+5BD2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+函	U+51FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喊	U+558A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+罕	U+7F55	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翰	U+7FF0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撼	U+64BC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捍	U+634D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旱	U+65F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+憾	U+61BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悍	U+608D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+焊	U+710A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汗	U+6C57	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汉	U+6C49	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夯	U+592F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杭	U+676D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+航	U+822A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壕	U+58D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嚎	U+568E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豪	U+8C6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毫	U+6BEB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郝	U+90DD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+好	U+597D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耗	U+8017	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+号	U+53F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浩	U+6D69	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呵	U+5475	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喝	U+559D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荷	U+8377	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菏	U+83CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+核	U+6838	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+禾	U+79BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+和	U+548C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+何	U+4F55	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+合	U+5408	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盒	U+76D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+貉	U+8C89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阂	U+9602	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+河	U+6CB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涸	U+6DB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赫	U+8D6B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+褐	U+8910	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鹤	U+9E64	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贺	U+8D3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘿	U+563F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+黑	U+9ED1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痕	U+75D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+很	U+5F88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狠	U+72E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恨	U+6068	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哼	U+54FC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亨	U+4EA8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+横	U+6A2A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衡	U+8861	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恒	U+6052	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轰	U+8F70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哄	U+54C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烘	U+70D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虹	U+8679	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸿	U+9E3F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洪	U+6D2A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宏	U+5B8F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弘	U+5F18	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+红	U+7EA2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喉	U+5589	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侯	U+4FAF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猴	U+7334	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吼	U+543C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厚	U+539A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+候	U+5019	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+后	U+540E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呼	U+547C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乎	U+4E4E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忽	U+5FFD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瑚	U+745A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壶	U+58F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+葫	U+846B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胡	U+80E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蝴	U+8774	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狐	U+72D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糊	U+7CCA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+湖	U+6E56	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弧	U+5F27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虎	U+864E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唬	U+552C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+护	U+62A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+互	U+4E92	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沪	U+6CAA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+户	U+6237	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+花	U+82B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哗	U+54D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+华	U+534E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猾	U+733E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滑	U+6ED1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+画	U+753B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+划	U+5212	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+化	U+5316	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+话	U+8BDD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+槐	U+69D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+徊	U+5F8A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怀	U+6000	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淮	U+6DEE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坏	U+574F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+欢	U+6B22	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+环	U+73AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桓	U+6853	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+还	U+8FD8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缓	U+7F13	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+换	U+6362	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+患	U+60A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唤	U+5524	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痪	U+75EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豢	U+8C62	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+焕	U+7115	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涣	U+6DA3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宦	U+5BA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幻	U+5E7B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荒	U+8352	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慌	U+614C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+黄	U+9EC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磺	U+78FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蝗	U+8757	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+簧	U+7C27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皇	U+7687	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凰	U+51F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惶	U+60F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+煌	U+714C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晃	U+6643	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幌	U+5E4C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恍	U+604D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谎	U+8C0E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灰	U+7070	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挥	U+6325	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辉	U+8F89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+徽	U+5FBD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恢	U+6062	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛔	U+86D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+回	U+56DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毁	U+6BC1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悔	U+6094	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慧	U+6167	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卉	U+5349	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惠	U+60E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晦	U+6666	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贿	U+8D3F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秽	U+79FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+会	U+4F1A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烩	U+70E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汇	U+6C47	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讳	U+8BB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诲	U+8BF2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绘	U+7ED8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荤	U+8364	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昏	U+660F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+婚	U+5A5A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+魂	U+9B42	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浑	U+6D51	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+混	U+6DF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豁	U+8C41	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+活	U+6D3B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伙	U+4F19	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+火	U+706B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+获	U+83B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+或	U+6216	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惑	U+60D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霍	U+970D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+货	U+8D27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祸	U+7978	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+击	U+51FB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+圾	U+573E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+基	U+57FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+机	U+673A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+畸	U+7578	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稽	U+7A3D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+积	U+79EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+箕	U+7B95	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肌	U+808C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饥	U+9965	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迹	U+8FF9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+激	U+6FC0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讥	U+8BA5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸡	U+9E21	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姬	U+59EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绩	U+7EE9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缉	U+7F09	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吉	U+5409	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+极	U+6781	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棘	U+68D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辑	U+8F91	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+籍	U+7C4D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+集	U+96C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+及	U+53CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+急	U+6025	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疾	U+75BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汲	U+6C72	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+即	U+5373	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嫉	U+5AC9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+级	U+7EA7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挤	U+6324	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+几	U+51E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脊	U+810A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+己	U+5DF1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蓟	U+84DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+技	U+6280	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冀	U+5180	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+季	U+5B63	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伎	U+4F0E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祭	U+796D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剂	U+5242	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悸	U+60B8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+济	U+6D4E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寄	U+5BC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寂	U+5BC2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+计	U+8BA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+记	U+8BB0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+既	U+65E2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忌	U+5FCC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+际	U+9645	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妓	U+5993	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+继	U+7EE7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纪	U+7EAA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘉	U+5609	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枷	U+67B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夹	U+5939	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佳	U+4F73	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+家	U+5BB6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+加	U+52A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荚	U+835A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颊	U+988A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贾	U+8D3E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甲	U+7532	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钾	U+94BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+假	U+5047	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稼	U+7A3C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+价	U+4EF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+架	U+67B6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驾	U+9A7E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嫁	U+5AC1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+歼	U+6B7C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+监	U+76D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坚	U+575A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尖	U+5C16	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笺	U+7B3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+间	U+95F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+煎	U+714E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兼	U+517C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肩	U+80A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+艰	U+8270	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奸	U+5978	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缄	U+7F04	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茧	U+8327	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+检	U+68C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柬	U+67EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碱	U+78B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硷	U+7877	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拣	U+62E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捡	U+6361	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+简	U+7B80	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俭	U+4FED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剪	U+526A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+减	U+51CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荐	U+8350	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+槛	U+69DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鉴	U+9274	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+践	U+8DF5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贱	U+8D31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+见	U+89C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+键	U+952E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+箭	U+7BAD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+件	U+4EF6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+健	U+5065	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舰	U+8230	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剑	U+5251	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饯	U+996F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渐	U+6E10	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溅	U+6E85	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涧	U+6DA7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+建	U+5EFA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+僵	U+50F5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姜	U+59DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+将	U+5C06	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浆	U+6D46	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+江	U+6C5F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疆	U+7586	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蒋	U+848B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桨	U+6868	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奖	U+5956	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讲	U+8BB2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匠	U+5320	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酱	U+9171	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+降	U+964D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蕉	U+8549	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+椒	U+6912	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+礁	U+7901	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+焦	U+7126	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胶	U+80F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+交	U+4EA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郊	U+90CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浇	U+6D47	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骄	U+9A84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娇	U+5A07	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嚼	U+56BC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搅	U+6405	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铰	U+94F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矫	U+77EB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侥	U+4FA5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脚	U+811A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狡	U+72E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+角	U+89D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饺	U+997A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缴	U+7F34	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绞	U+7EDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剿	U+527F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+教	U+6559	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酵	U+9175	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轿	U+8F7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+较	U+8F83	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叫	U+53EB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窖	U+7A96	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揭	U+63ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+接	U+63A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皆	U+7686	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秸	U+79F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+街	U+8857	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阶	U+9636	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+截	U+622A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+劫	U+52AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+节	U+8282	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桔	U+6854	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杰	U+6770	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捷	U+6377	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+睫	U+776B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+竭	U+7AED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洁	U+6D01	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+结	U+7ED3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+解	U+89E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姐	U+59D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戒	U+6212	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+藉	U+85C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芥	U+82A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+界	U+754C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+借	U+501F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+介	U+4ECB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疥	U+75A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诫	U+8BEB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+届	U+5C4A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巾	U+5DFE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筋	U+7B4B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斤	U+65A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+金	U+91D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+今	U+4ECA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+津	U+6D25	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+襟	U+895F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+紧	U+7D27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锦	U+9526	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仅	U+4EC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谨	U+8C28	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+进	U+8FDB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+靳	U+9773	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晋	U+664B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+禁	U+7981	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+近	U+8FD1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烬	U+70EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浸	U+6D78	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尽	U+5C3D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+劲	U+52B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荆	U+8346	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兢	U+5162	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茎	U+830E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+睛	U+775B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晶	U+6676	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鲸	U+9CB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+京	U+4EAC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惊	U+60CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+精	U+7CBE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粳	U+7CB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+经	U+7ECF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+井	U+4E95	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+警	U+8B66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+景	U+666F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颈	U+9888	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+静	U+9759	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+境	U+5883	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敬	U+656C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镜	U+955C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+径	U+5F84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痉	U+75C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+靖	U+9756	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+竟	U+7ADF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+竞	U+7ADE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+净	U+51C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炯	U+70AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窘	U+7A98	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揪	U+63EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+究	U+7A76	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纠	U+7EA0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玖	U+7396	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+韭	U+97ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+久	U+4E45	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灸	U+7078	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+九	U+4E5D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酒	U+9152	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厩	U+53A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+救	U+6551	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旧	U+65E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臼	U+81FC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舅	U+8205	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咎	U+548E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+就	U+5C31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疚	U+759A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鞠	U+97A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拘	U+62D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狙	U+72D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疽	U+75BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+居	U+5C45	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驹	U+9A79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菊	U+83CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+局	U+5C40	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咀	U+5480	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矩	U+77E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+举	U+4E3E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沮	U+6CAE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+聚	U+805A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拒	U+62D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+据	U+636E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巨	U+5DE8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+具	U+5177	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+距	U+8DDD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+踞	U+8E1E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锯	U+952F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俱	U+4FF1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+句	U+53E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惧	U+60E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炬	U+70AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剧	U+5267	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捐	U+6350	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鹃	U+9E43	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娟	U+5A1F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倦	U+5026	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眷	U+7737	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卷	U+5377	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绢	U+7EE2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撅	U+6485	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+攫	U+652B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抉	U+6289	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掘	U+6398	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倔	U+5014	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爵	U+7235	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+觉	U+89C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+决	U+51B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诀	U+8BC0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绝	U+7EDD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+均	U+5747	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菌	U+83CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钧	U+94A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+军	U+519B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+君	U+541B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峻	U+5CFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俊	U+4FCA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+竣	U+7AE3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浚	U+6D5A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郡	U+90E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骏	U+9A8F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喀	U+5580	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咖	U+5496	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卡	U+5361	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咯	U+54AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+开	U+5F00	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揩	U+63E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+楷	U+6977	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凯	U+51EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慨	U+6168	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刊	U+520A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堪	U+582A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勘	U+52D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坎	U+574E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砍	U+780D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+看	U+770B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+康	U+5EB7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慷	U+6177	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糠	U+7CE0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扛	U+625B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抗	U+6297	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亢	U+4EA2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炕	U+7095	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+考	U+8003	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拷	U+62F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烤	U+70E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+靠	U+9760	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坷	U+5777	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苛	U+82DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柯	U+67EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棵	U+68F5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磕	U+78D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颗	U+9897	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+科	U+79D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壳	U+58F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咳	U+54B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+可	U+53EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渴	U+6E34	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+克	U+514B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刻	U+523B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+客	U+5BA2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+课	U+8BFE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肯	U+80AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啃	U+5543	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垦	U+57A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恳	U+6073	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坑	U+5751	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吭	U+542D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+空	U+7A7A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恐	U+6050	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孔	U+5B54	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+控	U+63A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抠	U+62A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+口	U+53E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扣	U+6263	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寇	U+5BC7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枯	U+67AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哭	U+54ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窟	U+7A9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苦	U+82E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酷	U+9177	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+库	U+5E93	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裤	U+88E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夸	U+5938	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垮	U+57AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挎	U+630E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跨	U+8DE8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胯	U+80EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+块	U+5757	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筷	U+7B77	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侩	U+4FA9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+快	U+5FEB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宽	U+5BBD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+款	U+6B3E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匡	U+5321	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筐	U+7B50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狂	U+72C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+框	U+6846	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矿	U+77FF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眶	U+7736	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旷	U+65F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+况	U+51B5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亏	U+4E8F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盔	U+76D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岿	U+5CBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窥	U+7AA5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+葵	U+8475	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奎	U+594E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+魁	U+9B41	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+傀	U+5080	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+馈	U+9988	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+愧	U+6127	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溃	U+6E83	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坤	U+5764	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昆	U+6606	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捆	U+6346	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+困	U+56F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+括	U+62EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扩	U+6269	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+廓	U+5ED3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阔	U+9614	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垃	U+5783	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拉	U+62C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喇	U+5587	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜡	U+8721	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腊	U+814A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辣	U+8FA3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啦	U+5566	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莱	U+83B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+来	U+6765	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赖	U+8D56	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蓝	U+84DD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+婪	U+5A6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栏	U+680F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拦	U+62E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篮	U+7BEE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阑	U+9611	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兰	U+5170	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+澜	U+6F9C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谰	U+8C30	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揽	U+63FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+览	U+89C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+懒	U+61D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缆	U+7F06	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烂	U+70C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滥	U+6EE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琅	U+7405	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+榔	U+6994	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狼	U+72FC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+廊	U+5ECA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郎	U+90CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朗	U+6717	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浪	U+6D6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捞	U+635E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+劳	U+52B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牢	U+7262	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+老	U+8001	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佬	U+4F6C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姥	U+59E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酪	U+916A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烙	U+70D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涝	U+6D9D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勒	U+52D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乐	U+4E50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雷	U+96F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镭	U+956D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蕾	U+857E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磊	U+78CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+累	U+7D2F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+儡	U+5121	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垒	U+5792	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+擂	U+64C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肋	U+808B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+类	U+7C7B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泪	U+6CEA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棱	U+68F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+楞	U+695E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冷	U+51B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厘	U+5398	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梨	U+68A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+犁	U+7281	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+黎	U+9ECE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篱	U+7BF1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狸	U+72F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+离	U+79BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漓	U+6F13	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+理	U+7406	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+李	U+674E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+里	U+91CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鲤	U+9CA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+礼	U+793C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莉	U+8389	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荔	U+8354	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吏	U+540F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栗	U+6817	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丽	U+4E3D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厉	U+5389	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+励	U+52B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砾	U+783E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+历	U+5386	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+利	U+5229	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+傈	U+5088	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+例	U+4F8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俐	U+4FD0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痢	U+75E2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+立	U+7ACB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粒	U+7C92	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沥	U+6CA5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隶	U+96B6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+力	U+529B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+璃	U+7483	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哩	U+54E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俩	U+4FE9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+联	U+8054	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莲	U+83B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+连	U+8FDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镰	U+9570	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+廉	U+5EC9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怜	U+601C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涟	U+6D9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帘	U+5E18	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敛	U+655B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脸	U+8138	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+链	U+94FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恋	U+604B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炼	U+70BC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+练	U+7EC3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粮	U+7CAE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凉	U+51C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梁	U+6881	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粱	U+7CB1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+良	U+826F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+两	U+4E24	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辆	U+8F86	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+量	U+91CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晾	U+667E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亮	U+4EAE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谅	U+8C05	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撩	U+64A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+聊	U+804A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+僚	U+50DA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疗	U+7597	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+燎	U+71CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寥	U+5BE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辽	U+8FBD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+潦	U+6F66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+了	U+4E86	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撂	U+6482	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镣	U+9563	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+廖	U+5ED6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+料	U+6599	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+列	U+5217	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裂	U+88C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烈	U+70C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+劣	U+52A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猎	U+730E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琳	U+7433	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+林	U+6797	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磷	U+78F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霖	U+9716	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+临	U+4E34	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邻	U+90BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鳞	U+9CDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淋	U+6DCB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凛	U+51DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赁	U+8D41	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吝	U+541D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拎	U+62CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玲	U+73B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菱	U+83F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+零	U+96F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+龄	U+9F84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铃	U+94C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伶	U+4F36	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羚	U+7F9A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凌	U+51CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灵	U+7075	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陵	U+9675	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岭	U+5CAD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+领	U+9886	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+另	U+53E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+令	U+4EE4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溜	U+6E9C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琉	U+7409	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+榴	U+69B4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硫	U+786B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+馏	U+998F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+留	U+7559	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刘	U+5218	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘤	U+7624	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+流	U+6D41	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柳	U+67F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+六	U+516D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+龙	U+9F99	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+聋	U+804B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咙	U+5499	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笼	U+7B3C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窿	U+7ABF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隆	U+9686	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垄	U+5784	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拢	U+62E2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陇	U+9647	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+楼	U+697C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娄	U+5A04	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搂	U+6402	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篓	U+7BD3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漏	U+6F0F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陋	U+964B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芦	U+82A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卢	U+5362	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颅	U+9885	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庐	U+5E90	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炉	U+7089	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掳	U+63B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卤	U+5364	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虏	U+864F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鲁	U+9C81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+麓	U+9E93	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碌	U+788C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+露	U+9732	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+路	U+8DEF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赂	U+8D42	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鹿	U+9E7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+潞	U+6F5E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+禄	U+7984	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+录	U+5F55	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陆	U+9646	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戮	U+622E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驴	U+9A74	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吕	U+5415	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铝	U+94DD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侣	U+4FA3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旅	U+65C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+履	U+5C65	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屡	U+5C61	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缕	U+7F15	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虑	U+8651	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氯	U+6C2F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+律	U+5F8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+率	U+7387	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滤	U+6EE4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绿	U+7EFF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峦	U+5CE6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挛	U+631B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孪	U+5B6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滦	U+6EE6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卵	U+5375	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乱	U+4E71	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掠	U+63A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+略	U+7565	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抡	U+62A1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轮	U+8F6E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伦	U+4F26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仑	U+4ED1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沦	U+6CA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纶	U+7EB6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+论	U+8BBA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萝	U+841D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+螺	U+87BA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+罗	U+7F57	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逻	U+903B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锣	U+9523	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+箩	U+7BA9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骡	U+9AA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裸	U+88F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+落	U+843D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洛	U+6D1B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骆	U+9A86	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+络	U+7EDC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妈	U+5988	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+麻	U+9EBB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玛	U+739B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+码	U+7801	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚂	U+8682	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+马	U+9A6C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骂	U+9A82	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘛	U+561B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吗	U+5417	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+埋	U+57CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+买	U+4E70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+麦	U+9EA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卖	U+5356	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迈	U+8FC8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脉	U+8109	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞒	U+7792	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+馒	U+9992	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛮	U+86EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+满	U+6EE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔓	U+8513	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曼	U+66FC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慢	U+6162	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漫	U+6F2B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谩	U+8C29	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芒	U+8292	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茫	U+832B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盲	U+76F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氓	U+6C13	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忙	U+5FD9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莽	U+83BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猫	U+732B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茅	U+8305	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锚	U+951A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毛	U+6BDB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矛	U+77DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铆	U+94C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卯	U+536F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茂	U+8302	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冒	U+5192	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帽	U+5E3D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+貌	U+8C8C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贸	U+8D38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+么	U+4E48	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玫	U+73AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枚	U+679A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梅	U+6885	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酶	U+9176	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霉	U+9709	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+煤	U+7164	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+没	U+6CA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眉	U+7709	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+媒	U+5A92	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镁	U+9541	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+每	U+6BCF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+美	U+7F8E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昧	U+6627	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寐	U+5BD0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妹	U+59B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+媚	U+5A9A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+门	U+95E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闷	U+95F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+们	U+4EEC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萌	U+840C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蒙	U+8499	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+檬	U+6AAC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盟	U+76DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锰	U+9530	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猛	U+731B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梦	U+68A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孟	U+5B5F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眯	U+772F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+醚	U+919A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+靡	U+9761	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糜	U+7CDC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迷	U+8FF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谜	U+8C1C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弥	U+5F25	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+米	U+7C73	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秘	U+79D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+觅	U+89C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泌	U+6CCC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜜	U+871C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+密	U+5BC6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幂	U+5E42	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棉	U+68C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眠	U+7720	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绵	U+7EF5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冕	U+5195	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+免	U+514D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勉	U+52C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娩	U+5A29	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缅	U+7F05	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+面	U+9762	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苗	U+82D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+描	U+63CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞄	U+7784	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+藐	U+85D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秒	U+79D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渺	U+6E3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庙	U+5E99	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妙	U+5999	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔑	U+8511	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灭	U+706D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+民	U+6C11	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抿	U+62BF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皿	U+76BF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敏	U+654F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悯	U+60AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闽	U+95FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+明	U+660E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+螟	U+879F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸣	U+9E23	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铭	U+94ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+名	U+540D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+命	U+547D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谬	U+8C2C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摸	U+6478	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摹	U+6479	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蘑	U+8611	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+模	U+6A21	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膜	U+819C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磨	U+78E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摩	U+6469	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+魔	U+9B54	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抹	U+62B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+末	U+672B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莫	U+83AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+墨	U+58A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+默	U+9ED8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沫	U+6CAB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漠	U+6F20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寞	U+5BDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陌	U+964C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谋	U+8C0B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牟	U+725F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+某	U+67D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拇	U+62C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牡	U+7261	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亩	U+4EA9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姆	U+59C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+母	U+6BCD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+墓	U+5893	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+暮	U+66AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幕	U+5E55	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+募	U+52DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慕	U+6155	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+木	U+6728	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+目	U+76EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+睦	U+7766	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牧	U+7267	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+穆	U+7A46	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拿	U+62FF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哪	U+54EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呐	U+5450	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钠	U+94A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+那	U+90A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娜	U+5A1C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纳	U+7EB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氖	U+6C16	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乃	U+4E43	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奶	U+5976	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耐	U+8010	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奈	U+5948	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+南	U+5357	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+男	U+7537	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+难	U+96BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+囊	U+56CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挠	U+6320	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脑	U+8111	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恼	U+607C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闹	U+95F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淖	U+6DD6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呢	U+5462	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+馁	U+9981	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+内	U+5185	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嫩	U+5AE9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+能	U+80FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妮	U+59AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霓	U+9713	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倪	U+502A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泥	U+6CE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尼	U+5C3C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拟	U+62DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+你	U+4F60	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匿	U+533F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腻	U+817B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逆	U+9006	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溺	U+6EBA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔫	U+852B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拈	U+62C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+年	U+5E74	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碾	U+78BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撵	U+64B5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捻	U+637B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+念	U+5FF5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娘	U+5A18	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酿	U+917F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸟	U+9E1F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尿	U+5C3F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捏	U+634F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+聂	U+8042	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孽	U+5B7D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啮	U+556E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镊	U+954A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镍	U+954D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涅	U+6D85	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+您	U+60A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柠	U+67E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狞	U+72DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凝	U+51DD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宁	U+5B81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拧	U+62E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泞	U+6CDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牛	U+725B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扭	U+626D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钮	U+94AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纽	U+7EBD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脓	U+8113	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浓	U+6D53	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+农	U+519C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弄	U+5F04	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奴	U+5974	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+努	U+52AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怒	U+6012	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+女	U+5973	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+暖	U+6696	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虐	U+8650	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疟	U+759F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挪	U+632A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+懦	U+61E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糯	U+7CEF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诺	U+8BFA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哦	U+54E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+欧	U+6B27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸥	U+9E25	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殴	U+6BB4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+藕	U+85D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呕	U+5455	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+偶	U+5076	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沤	U+6CA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啪	U+556A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+趴	U+8DB4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爬	U+722C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帕	U+5E15	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怕	U+6015	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琶	U+7436	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拍	U+62CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+排	U+6392	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牌	U+724C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+徘	U+5F98	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+湃	U+6E43	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+派	U+6D3E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+攀	U+6500	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+潘	U+6F58	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盘	U+76D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+磐	U+78D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盼	U+76FC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+畔	U+7554	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+判	U+5224	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叛	U+53DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乓	U+4E53	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庞	U+5E9E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旁	U+65C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耪	U+802A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胖	U+80D6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抛	U+629B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咆	U+5486	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刨	U+5228	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炮	U+70AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袍	U+888D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跑	U+8DD1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泡	U+6CE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呸	U+5478	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胚	U+80DA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+培	U+57F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裴	U+88F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赔	U+8D54	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陪	U+966A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+配	U+914D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佩	U+4F69	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沛	U+6C9B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喷	U+55B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盆	U+76C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砰	U+7830	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抨	U+62A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烹	U+70F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+澎	U+6F8E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彭	U+5F6D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蓬	U+84EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棚	U+68DA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硼	U+787C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篷	U+7BF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膨	U+81A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朋	U+670B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鹏	U+9E4F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捧	U+6367	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碰	U+78B0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坯	U+576F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砒	U+7812	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霹	U+9739	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+批	U+6279	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+披	U+62AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+劈	U+5288	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琵	U+7435	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毗	U+6BD7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啤	U+5564	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脾	U+813E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疲	U+75B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皮	U+76AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匹	U+5339	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痞	U+75DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+僻	U+50FB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屁	U+5C41	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+譬	U+8B6C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篇	U+7BC7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+偏	U+504F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+片	U+7247	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骗	U+9A97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+飘	U+98D8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漂	U+6F02	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓢	U+74E2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+票	U+7968	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撇	U+6487	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞥	U+77A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拼	U+62FC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+频	U+9891	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贫	U+8D2B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+品	U+54C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+聘	U+8058	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乒	U+4E52	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坪	U+576A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苹	U+82F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萍	U+840D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+平	U+5E73	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凭	U+51ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓶	U+74F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+评	U+8BC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屏	U+5C4F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坡	U+5761	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泼	U+6CFC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颇	U+9887	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+婆	U+5A46	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+破	U+7834	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+魄	U+9B44	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迫	U+8FEB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粕	U+7C95	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剖	U+5256	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扑	U+6251	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铺	U+94FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仆	U+4EC6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莆	U+8386	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+葡	U+8461	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+菩	U+83E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蒲	U+84B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+埔	U+57D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朴	U+6734	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+圃	U+5703	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+普	U+666E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浦	U+6D66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谱	U+8C31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曝	U+66DD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瀑	U+7011	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+期	U+671F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+欺	U+6B3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栖	U+6816	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戚	U+621A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妻	U+59BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+七	U+4E03	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凄	U+51C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漆	U+6F06	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柒	U+67D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沏	U+6C8F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+其	U+5176	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棋	U+68CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奇	U+5947	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+歧	U+6B67	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+畦	U+7566	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+崎	U+5D0E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脐	U+8110	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+齐	U+9F50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旗	U+65D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祈	U+7948	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祁	U+7941	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骑	U+9A91	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+起	U+8D77	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岂	U+5C82	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乞	U+4E5E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+企	U+4F01	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+启	U+542F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+契	U+5951	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砌	U+780C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+器	U+5668	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+气	U+6C14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迄	U+8FC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弃	U+5F03	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汽	U+6C7D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泣	U+6CE3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讫	U+8BAB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掐	U+6390	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恰	U+6070	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洽	U+6D3D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牵	U+7275	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扦	U+6266	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钎	U+948E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铅	U+94C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+千	U+5343	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迁	U+8FC1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+签	U+7B7E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仟	U+4EDF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谦	U+8C26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乾	U+4E7E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+黔	U+9ED4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钱	U+94B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钳	U+94B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+前	U+524D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+潜	U+6F5C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遣	U+9063	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浅	U+6D45	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谴	U+8C34	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堑	U+5811	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嵌	U+5D4C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+欠	U+6B20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+歉	U+6B49	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枪	U+67AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呛	U+545B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腔	U+8154	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羌	U+7F8C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+墙	U+5899	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔷	U+8537	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+强	U+5F3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抢	U+62A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+橇	U+6A47	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锹	U+9539	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+敲	U+6572	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悄	U+6084	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桥	U+6865	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞧	U+77A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乔	U+4E54	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侨	U+4FA8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巧	U+5DE7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鞘	U+9798	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撬	U+64AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翘	U+7FD8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峭	U+5CED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俏	U+4FCF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窍	U+7A8D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+切	U+5207	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茄	U+8304	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+且	U+4E14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怯	U+602F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窃	U+7A83	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钦	U+94A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侵	U+4FB5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亲	U+4EB2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秦	U+79E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琴	U+7434	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勤	U+52E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芹	U+82B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+擒	U+64D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+禽	U+79BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寝	U+5BDD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沁	U+6C81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+青	U+9752	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轻	U+8F7B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氢	U+6C22	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倾	U+503E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卿	U+537F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+清	U+6E05	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+擎	U+64CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晴	U+6674	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氰	U+6C30	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+情	U+60C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+顷	U+9877	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+请	U+8BF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庆	U+5E86	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琼	U+743C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+穷	U+7A77	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秋	U+79CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丘	U+4E18	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邱	U+90B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+球	U+7403	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+求	U+6C42	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+囚	U+56DA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酋	U+914B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泅	U+6CC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+趋	U+8D8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+区	U+533A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛆	U+86C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曲	U+66F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+躯	U+8EAF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屈	U+5C48	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驱	U+9A71	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渠	U+6E20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+取	U+53D6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娶	U+5A36	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+龋	U+9F8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+趣	U+8DA3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+去	U+53BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+圈	U+5708	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颧	U+98A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+权	U+6743	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+醛	U+919B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泉	U+6CC9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+全	U+5168	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痊	U+75CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拳	U+62F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+犬	U+72AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+券	U+5238	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+劝	U+529D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缺	U+7F3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炔	U+7094	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘸	U+7638	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+却	U+5374	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鹊	U+9E4A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+榷	U+69B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+确	U+786E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雀	U+96C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裙	U+88D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+群	U+7FA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+然	U+7136	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+燃	U+71C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冉	U+5189	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+染	U+67D3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓤	U+74E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壤	U+58E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+攘	U+6518	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嚷	U+56B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+让	U+8BA9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饶	U+9976	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扰	U+6270	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绕	U+7ED5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惹	U+60F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+热	U+70ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壬	U+58EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仁	U+4EC1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+人	U+4EBA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忍	U+5FCD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+韧	U+97E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+任	U+4EFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+认	U+8BA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刃	U+5203	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妊	U+598A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纫	U+7EAB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扔	U+6254	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仍	U+4ECD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+日	U+65E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戎	U+620E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茸	U+8338	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蓉	U+84C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荣	U+8363	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+融	U+878D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+熔	U+7194	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溶	U+6EB6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+容	U+5BB9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绒	U+7ED2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冗	U+5197	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揉	U+63C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柔	U+67D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肉	U+8089	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茹	U+8339	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蠕	U+8815	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+儒	U+5112	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孺	U+5B7A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+如	U+5982	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辱	U+8FB1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乳	U+4E73	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汝	U+6C5D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+入	U+5165	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+褥	U+8925	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+软	U+8F6F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阮	U+962E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蕊	U+854A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瑞	U+745E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锐	U+9510	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闰	U+95F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+润	U+6DA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+若	U+82E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弱	U+5F31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撒	U+6492	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洒	U+6D12	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萨	U+8428	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腮	U+816E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鳃	U+9CC3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+塞	U+585E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赛	U+8D5B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+三	U+4E09	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叁	U+53C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伞	U+4F1E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+散	U+6563	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桑	U+6851	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嗓	U+55D3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丧	U+4E27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搔	U+6414	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骚	U+9A9A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扫	U+626B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嫂	U+5AC2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瑟	U+745F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+色	U+8272	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涩	U+6DA9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+森	U+68EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+僧	U+50E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莎	U+838E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砂	U+7802	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杀	U+6740	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刹	U+5239	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沙	U+6C99	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纱	U+7EB1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+傻	U+50BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啥	U+5565	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+煞	U+715E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筛	U+7B5B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晒	U+6652	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+珊	U+73CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苫	U+82EB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杉	U+6749	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+山	U+5C71	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+删	U+5220	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+煽	U+717D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衫	U+886B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闪	U+95EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陕	U+9655	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+擅	U+64C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赡	U+8D61	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膳	U+81B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+善	U+5584	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汕	U+6C55	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扇	U+6247	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缮	U+7F2E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+墒	U+5892	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伤	U+4F24	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+商	U+5546	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赏	U+8D4F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晌	U+664C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+上	U+4E0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尚	U+5C1A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裳	U+88F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梢	U+68A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捎	U+634E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稍	U+7A0D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烧	U+70E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芍	U+828D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勺	U+52FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+韶	U+97F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+少	U+5C11	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哨	U+54E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邵	U+90B5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绍	U+7ECD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奢	U+5962	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赊	U+8D4A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛇	U+86C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舌	U+820C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舍	U+820D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赦	U+8D66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摄	U+6444	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+射	U+5C04	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慑	U+6151	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涉	U+6D89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+社	U+793E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+设	U+8BBE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砷	U+7837	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+申	U+7533	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呻	U+547B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伸	U+4F38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+身	U+8EAB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+深	U+6DF1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娠	U+5A20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绅	U+7EC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+神	U+795E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沈	U+6C88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+审	U+5BA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+婶	U+5A76	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甚	U+751A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肾	U+80BE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慎	U+614E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渗	U+6E17	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+声	U+58F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+生	U+751F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甥	U+7525	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牲	U+7272	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+升	U+5347	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绳	U+7EF3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+省	U+7701	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盛	U+76DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剩	U+5269	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胜	U+80DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+圣	U+5723	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+师	U+5E08	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+失	U+5931	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狮	U+72EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+施	U+65BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+湿	U+6E7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诗	U+8BD7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尸	U+5C38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虱	U+8671	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+十	U+5341	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+石	U+77F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拾	U+62FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+时	U+65F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+什	U+4EC0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+食	U+98DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚀	U+8680	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+实	U+5B9E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+识	U+8BC6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+史	U+53F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矢	U+77E2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+使	U+4F7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屎	U+5C4E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驶	U+9A76	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+始	U+59CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+式	U+5F0F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+示	U+793A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+士	U+58EB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+世	U+4E16	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柿	U+67FF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+事	U+4E8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拭	U+62ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+誓	U+8A93	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逝	U+901D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+势	U+52BF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+是	U+662F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嗜	U+55DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+噬	U+566C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+适	U+9002	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仕	U+4ED5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侍	U+4F8D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+释	U+91CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饰	U+9970	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氏	U+6C0F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+市	U+5E02	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恃	U+6043	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+室	U+5BA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+视	U+89C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+试	U+8BD5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+收	U+6536	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+手	U+624B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+首	U+9996	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+守	U+5B88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寿	U+5BFF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+授	U+6388	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+售	U+552E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+受	U+53D7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘦	U+7626	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兽	U+517D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔬	U+852C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枢	U+67A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梳	U+68B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殊	U+6B8A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抒	U+6292	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+输	U+8F93	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叔	U+53D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舒	U+8212	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淑	U+6DD1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疏	U+758F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+书	U+4E66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赎	U+8D4E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孰	U+5B70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+熟	U+719F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+薯	U+85AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+暑	U+6691	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曙	U+66D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+署	U+7F72	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜀	U+8700	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+黍	U+9ECD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鼠	U+9F20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+属	U+5C5E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+术	U+672F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+述	U+8FF0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+树	U+6811	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+束	U+675F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戍	U+620D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+竖	U+7AD6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+墅	U+5885	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庶	U+5EB6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+数	U+6570	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漱	U+6F31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恕	U+6055	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刷	U+5237	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耍	U+800D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摔	U+6454	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衰	U+8870	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甩	U+7529	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帅	U+5E05	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栓	U+6813	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拴	U+62F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霜	U+971C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+双	U+53CC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爽	U+723D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谁	U+8C01	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+水	U+6C34	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+睡	U+7761	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+税	U+7A0E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吮	U+542E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞬	U+77AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+顺	U+987A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舜	U+821C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+说	U+8BF4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硕	U+7855	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朔	U+6714	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烁	U+70C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斯	U+65AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撕	U+6495	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘶	U+5636	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+思	U+601D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+私	U+79C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+司	U+53F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丝	U+4E1D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+死	U+6B7B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肆	U+8086	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寺	U+5BFA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嗣	U+55E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+四	U+56DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伺	U+4F3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+似	U+4F3C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饲	U+9972	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巳	U+5DF3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+松	U+677E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耸	U+8038	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怂	U+6002	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颂	U+9882	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+送	U+9001	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宋	U+5B8B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讼	U+8BBC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诵	U+8BF5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搜	U+641C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+艘	U+8258	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+擞	U+64DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嗽	U+55FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苏	U+82CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酥	U+9165	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俗	U+4FD7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+素	U+7D20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+速	U+901F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粟	U+7C9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+僳	U+50F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+塑	U+5851	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溯	U+6EAF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宿	U+5BBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诉	U+8BC9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肃	U+8083	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酸	U+9178	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蒜	U+849C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+算	U+7B97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虽	U+867D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隋	U+968B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+随	U+968F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绥	U+7EE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+髓	U+9AD3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碎	U+788E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岁	U+5C81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+穗	U+7A57	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遂	U+9042	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隧	U+96A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祟	U+795F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孙	U+5B59	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+损	U+635F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笋	U+7B0B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蓑	U+84D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梭	U+68AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唆	U+5506	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缩	U+7F29	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琐	U+7410	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+索	U+7D22	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锁	U+9501	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+所	U+6240	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+塌	U+584C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+他	U+4ED6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+它	U+5B83	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+她	U+5979	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+塔	U+5854	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+獭	U+736D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挞	U+631E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹋	U+8E4B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+踏	U+8E0F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胎	U+80CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苔	U+82D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抬	U+62AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+台	U+53F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泰	U+6CF0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酞	U+915E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+太	U+592A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+态	U+6001	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汰	U+6C70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坍	U+574D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摊	U+644A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贪	U+8D2A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘫	U+762B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滩	U+6EE9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坛	U+575B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+檀	U+6A80	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痰	U+75F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+潭	U+6F6D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谭	U+8C2D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谈	U+8C08	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坦	U+5766	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毯	U+6BEF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袒	U+8892	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碳	U+78B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+探	U+63A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叹	U+53F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炭	U+70AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汤	U+6C64	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+塘	U+5858	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+搪	U+642A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堂	U+5802	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棠	U+68E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膛	U+819B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唐	U+5510	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糖	U+7CD6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倘	U+5018	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+躺	U+8EBA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淌	U+6DCC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+趟	U+8D9F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烫	U+70EB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掏	U+638F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涛	U+6D9B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滔	U+6ED4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绦	U+7EE6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萄	U+8404	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桃	U+6843	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逃	U+9003	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淘	U+6DD8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陶	U+9676	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讨	U+8BA8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+套	U+5957	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+特	U+7279	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+藤	U+85E4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腾	U+817E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疼	U+75BC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+誊	U+8A8A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梯	U+68AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剔	U+5254	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+踢	U+8E22	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锑	U+9511	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+提	U+63D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+题	U+9898	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蹄	U+8E44	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啼	U+557C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+体	U+4F53	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+替	U+66FF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嚏	U+568F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惕	U+60D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涕	U+6D95	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+剃	U+5243	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屉	U+5C49	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+天	U+5929	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+添	U+6DFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+填	U+586B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+田	U+7530	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甜	U+751C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恬	U+606C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舔	U+8214	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腆	U+8146	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挑	U+6311	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+条	U+6761	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迢	U+8FE2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眺	U+773A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跳	U+8DF3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贴	U+8D34	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铁	U+94C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帖	U+5E16	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厅	U+5385	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+听	U+542C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烃	U+70C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汀	U+6C40	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+廷	U+5EF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+停	U+505C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亭	U+4EAD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庭	U+5EAD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挺	U+633A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+艇	U+8247	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+通	U+901A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桐	U+6850	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酮	U+916E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞳	U+77B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+同	U+540C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铜	U+94DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彤	U+5F64	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+童	U+7AE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桶	U+6876	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捅	U+6345	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筒	U+7B52	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+统	U+7EDF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痛	U+75DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+偷	U+5077	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+投	U+6295	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+头	U+5934	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+透	U+900F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凸	U+51F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秃	U+79C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+突	U+7A81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+图	U+56FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+徒	U+5F92	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+途	U+9014	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涂	U+6D82	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屠	U+5C60	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+土	U+571F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吐	U+5410	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兔	U+5154	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+湍	U+6E4D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+团	U+56E2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+推	U+63A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颓	U+9893	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腿	U+817F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜕	U+8715	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+褪	U+892A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+退	U+9000	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吞	U+541E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屯	U+5C6F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臀	U+81C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拖	U+62D6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+托	U+6258	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脱	U+8131	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸵	U+9E35	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陀	U+9640	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驮	U+9A6E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驼	U+9A7C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+椭	U+692D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妥	U+59A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拓	U+62D3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唾	U+553E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挖	U+6316	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哇	U+54C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛙	U+86D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洼	U+6D3C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娃	U+5A03	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓦	U+74E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袜	U+889C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+歪	U+6B6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+外	U+5916	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豌	U+8C4C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弯	U+5F2F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+湾	U+6E7E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玩	U+73A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+顽	U+987D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丸	U+4E38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烷	U+70F7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+完	U+5B8C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+碗	U+7897	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挽	U+633D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晚	U+665A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皖	U+7696	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惋	U+60CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宛	U+5B9B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+婉	U+5A49	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+万	U+4E07	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腕	U+8155	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汪	U+6C6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+王	U+738B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亡	U+4EA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枉	U+6789	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+网	U+7F51	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+往	U+5F80	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旺	U+65FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+望	U+671B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忘	U+5FD8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妄	U+5984	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+威	U+5A01	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巍	U+5DCD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+微	U+5FAE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+危	U+5371	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+韦	U+97E6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+违	U+8FDD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桅	U+6845	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+围	U+56F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唯	U+552F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惟	U+60DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+为	U+4E3A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+潍	U+6F4D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+维	U+7EF4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苇	U+82C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萎	U+840E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+委	U+59D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伟	U+4F1F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伪	U+4F2A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尾	U+5C3E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纬	U+7EAC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+未	U+672A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔚	U+851A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+味	U+5473	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+畏	U+754F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胃	U+80C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喂	U+5582	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+魏	U+9B4F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+位	U+4F4D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渭	U+6E2D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谓	U+8C13	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尉	U+5C09	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+慰	U+6170	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卫	U+536B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘟	U+761F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+温	U+6E29	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚊	U+868A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+文	U+6587	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闻	U+95FB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纹	U+7EB9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吻	U+543B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稳	U+7A33	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+紊	U+7D0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+问	U+95EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嗡	U+55E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翁	U+7FC1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瓮	U+74EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挝	U+631D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜗	U+8717	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涡	U+6DA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窝	U+7A9D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+我	U+6211	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斡	U+65A1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卧	U+5367	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+握	U+63E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沃	U+6C83	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巫	U+5DEB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呜	U+545C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钨	U+94A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乌	U+4E4C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+污	U+6C61	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诬	U+8BEC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屋	U+5C4B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+无	U+65E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芜	U+829C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+梧	U+68A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吾	U+543E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吴	U+5434	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毋	U+6BCB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+武	U+6B66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+五	U+4E94	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捂	U+6342	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+午	U+5348	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舞	U+821E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伍	U+4F0D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侮	U+4FAE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坞	U+575E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戊	U+620A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雾	U+96FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晤	U+6664	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+物	U+7269	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勿	U+52FF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+务	U+52A1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悟	U+609F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+误	U+8BEF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昔	U+6614	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+熙	U+7199	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+析	U+6790	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+西	U+897F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硒	U+7852	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矽	U+77FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晰	U+6670	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘻	U+563B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吸	U+5438	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锡	U+9521	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牺	U+727A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稀	U+7A00	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+息	U+606F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+希	U+5E0C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悉	U+6089	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+膝	U+819D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夕	U+5915	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惜	U+60DC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+熄	U+7184	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烯	U+70EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溪	U+6EAA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汐	U+6C50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+犀	U+7280	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+檄	U+6A84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袭	U+88AD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+席	U+5E2D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+习	U+4E60	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+媳	U+5AB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喜	U+559C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铣	U+94E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洗	U+6D17	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+系	U+7CFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隙	U+9699	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戏	U+620F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+细	U+7EC6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞎	U+778E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虾	U+867E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匣	U+5323	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霞	U+971E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辖	U+8F96	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+暇	U+6687	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峡	U+5CE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侠	U+4FA0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狭	U+72ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+下	U+4E0B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厦	U+53A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夏	U+590F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吓	U+5413	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掀	U+6380	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锨	U+9528	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+先	U+5148	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仙	U+4ED9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鲜	U+9C9C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纤	U+7EA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咸	U+54B8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贤	U+8D24	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衔	U+8854	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舷	U+8237	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闲	U+95F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涎	U+6D8E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+弦	U+5F26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嫌	U+5ACC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+显	U+663E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+险	U+9669	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+现	U+73B0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+献	U+732E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+县	U+53BF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腺	U+817A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+馅	U+9985	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羡	U+7FA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宪	U+5BAA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陷	U+9677	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+限	U+9650	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+线	U+7EBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+相	U+76F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厢	U+53A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镶	U+9576	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+香	U+9999	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+箱	U+7BB1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+襄	U+8944	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+湘	U+6E58	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乡	U+4E61	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翔	U+7FD4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祥	U+7965	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+详	U+8BE6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+想	U+60F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+响	U+54CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+享	U+4EAB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+项	U+9879	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巷	U+5DF7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+橡	U+6A61	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+像	U+50CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+向	U+5411	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+象	U+8C61	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萧	U+8427	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硝	U+785D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+霄	U+9704	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+削	U+524A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哮	U+54EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嚣	U+56A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+销	U+9500	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+消	U+6D88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宵	U+5BB5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淆	U+6DC6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晓	U+6653	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+小	U+5C0F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孝	U+5B5D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+校	U+6821	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肖	U+8096	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啸	U+5578	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+笑	U+7B11	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+效	U+6548	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+楔	U+6954	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+些	U+4E9B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+歇	U+6B47	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蝎	U+874E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鞋	U+978B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+协	U+534F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挟	U+631F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+携	U+643A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邪	U+90AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斜	U+659C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胁	U+80C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谐	U+8C10	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+写	U+5199	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+械	U+68B0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卸	U+5378	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蟹	U+87F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+懈	U+61C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泄	U+6CC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泻	U+6CFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谢	U+8C22	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屑	U+5C51	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+薪	U+85AA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芯	U+82AF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锌	U+950C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+欣	U+6B23	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辛	U+8F9B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+新	U+65B0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忻	U+5FFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+心	U+5FC3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+信	U+4FE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衅	U+8845	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+星	U+661F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腥	U+8165	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猩	U+7329	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+惺	U+60FA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兴	U+5174	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+刑	U+5211	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+型	U+578B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+形	U+5F62	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邢	U+90A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+行	U+884C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+醒	U+9192	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幸	U+5E78	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杏	U+674F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+性	U+6027	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姓	U+59D3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兄	U+5144	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凶	U+51F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胸	U+80F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匈	U+5308	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汹	U+6C79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雄	U+96C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+熊	U+718A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+休	U+4F11	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+修	U+4FEE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羞	U+7F9E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朽	U+673D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嗅	U+55C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锈	U+9508	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秀	U+79C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袖	U+8896	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绣	U+7EE3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+墟	U+589F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+戌	U+620C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+需	U+9700	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虚	U+865A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘘	U+5618	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+须	U+987B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+徐	U+5F90	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+许	U+8BB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蓄	U+84C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酗	U+9157	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叙	U+53D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旭	U+65ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+序	U+5E8F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+畜	U+755C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恤	U+6064	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+絮	U+7D6E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+婿	U+5A7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绪	U+7EEA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+续	U+7EED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轩	U+8F69	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喧	U+55A7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宣	U+5BA3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悬	U+60AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旋	U+65CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玄	U+7384	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+选	U+9009	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+癣	U+7663	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眩	U+7729	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绚	U+7EDA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+靴	U+9774	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+薛	U+859B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+学	U+5B66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+穴	U+7A74	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雪	U+96EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+血	U+8840	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勋	U+52CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+熏	U+718F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+循	U+5FAA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旬	U+65EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+询	U+8BE2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寻	U+5BFB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驯	U+9A6F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+巡	U+5DE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殉	U+6B89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汛	U+6C5B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+训	U+8BAD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讯	U+8BAF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逊	U+900A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迅	U+8FC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+压	U+538B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+押	U+62BC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸦	U+9E26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸭	U+9E2D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+呀	U+5440	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丫	U+4E2B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芽	U+82BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+牙	U+7259	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚜	U+869C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+崖	U+5D16	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衙	U+8859	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涯	U+6DAF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雅	U+96C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哑	U+54D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亚	U+4E9A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+讶	U+8BB6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+焉	U+7109	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咽	U+54BD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阉	U+9609	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烟	U+70DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淹	U+6DF9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盐	U+76D0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+严	U+4E25	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+研	U+7814	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜒	U+8712	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岩	U+5CA9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+延	U+5EF6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+言	U+8A00	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颜	U+989C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阎	U+960E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炎	U+708E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沿	U+6CBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奄	U+5944	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掩	U+63A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眼	U+773C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衍	U+884D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+演	U+6F14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+艳	U+8273	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+堰	U+5830	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+燕	U+71D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+厌	U+538C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砚	U+781A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雁	U+96C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+唁	U+5501	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彦	U+5F66	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+焰	U+7130	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宴	U+5BB4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谚	U+8C1A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+验	U+9A8C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殃	U+6B83	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+央	U+592E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸯	U+9E2F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秧	U+79E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杨	U+6768	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扬	U+626C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佯	U+4F6F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疡	U+75A1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羊	U+7F8A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洋	U+6D0B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阳	U+9633	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+氧	U+6C27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仰	U+4EF0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痒	U+75D2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+养	U+517B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+样	U+6837	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漾	U+6F3E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邀	U+9080	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腰	U+8170	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妖	U+5996	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瑶	U+7476	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摇	U+6447	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尧	U+5C27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遥	U+9065	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窑	U+7A91	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谣	U+8C23	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姚	U+59DA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咬	U+54AC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舀	U+8200	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+药	U+836F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+要	U+8981	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耀	U+8000	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+椰	U+6930	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+噎	U+564E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耶	U+8036	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爷	U+7237	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+野	U+91CE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冶	U+51B6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+也	U+4E5F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+页	U+9875	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掖	U+6396	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+业	U+4E1A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+叶	U+53F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曳	U+66F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+腋	U+814B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夜	U+591C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+液	U+6DB2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+一	U+4E00	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壹	U+58F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+医	U+533B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揖	U+63D6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铱	U+94F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+依	U+4F9D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+伊	U+4F0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衣	U+8863	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颐	U+9890	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+夷	U+5937	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遗	U+9057	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+移	U+79FB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仪	U+4EEA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胰	U+80F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疑	U+7591	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沂	U+6C82	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宜	U+5B9C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姨	U+59E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彝	U+5F5D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+椅	U+6905	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚁	U+8681	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+倚	U+501A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+已	U+5DF2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乙	U+4E59	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+矣	U+77E3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+以	U+4EE5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+艺	U+827A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抑	U+6291	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+易	U+6613	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邑	U+9091	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屹	U+5C79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亿	U+4EBF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+役	U+5F79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臆	U+81C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逸	U+9038	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肄	U+8084	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疫	U+75AB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+亦	U+4EA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裔	U+88D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+意	U+610F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毅	U+6BC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忆	U+5FC6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+义	U+4E49	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+益	U+76CA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+溢	U+6EA2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诣	U+8BE3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+议	U+8BAE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谊	U+8C0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+译	U+8BD1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+异	U+5F02	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翼	U+7FFC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+翌	U+7FCC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绎	U+7ECE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茵	U+8335	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荫	U+836B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+因	U+56E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殷	U+6BB7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+音	U+97F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阴	U+9634	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姻	U+59FB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吟	U+541F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+银	U+94F6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淫	U+6DEB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寅	U+5BC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+饮	U+996E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尹	U+5C39	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+引	U+5F15	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隐	U+9690	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+印	U+5370	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+英	U+82F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+樱	U+6A31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+婴	U+5A74	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鹰	U+9E70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+应	U+5E94	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缨	U+7F28	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+莹	U+83B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+萤	U+8424	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+营	U+8425	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+荧	U+8367	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蝇	U+8747	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迎	U+8FCE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赢	U+8D62	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盈	U+76C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+影	U+5F71	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+颖	U+9896	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+硬	U+786C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+映	U+6620	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哟	U+54DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拥	U+62E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佣	U+4F63	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臃	U+81C3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痈	U+75C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庸	U+5EB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雍	U+96CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+踊	U+8E0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛹	U+86F9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咏	U+548F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泳	U+6CF3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涌	U+6D8C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+永	U+6C38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+恿	U+607F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+勇	U+52C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+用	U+7528	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幽	U+5E7D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+优	U+4F18	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悠	U+60A0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忧	U+5FE7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尤	U+5C24	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+由	U+7531	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邮	U+90AE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铀	U+94C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+犹	U+72B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+油	U+6CB9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+游	U+6E38	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酉	U+9149	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+有	U+6709	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+友	U+53CB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+右	U+53F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佑	U+4F51	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+釉	U+91C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诱	U+8BF1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+又	U+53C8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+幼	U+5E7C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+迂	U+8FC2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淤	U+6DE4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+于	U+4E8E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盂	U+76C2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+榆	U+6986	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+虞	U+865E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+愚	U+611A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舆	U+8206	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+余	U+4F59	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+俞	U+4FDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逾	U+903E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鱼	U+9C7C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+愉	U+6109	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渝	U+6E1D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渔	U+6E14	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+隅	U+9685	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+予	U+4E88	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+娱	U+5A31	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+雨	U+96E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+与	U+4E0E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+屿	U+5C7F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+禹	U+79B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宇	U+5B87	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+语	U+8BED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+羽	U+7FBD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+玉	U+7389	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+域	U+57DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芋	U+828B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郁	U+90C1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吁	U+5401	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遇	U+9047	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喻	U+55BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峪	U+5CEA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+御	U+5FA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+愈	U+6108	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+欲	U+6B32	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狱	U+72F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+育	U+80B2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+誉	U+8A89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浴	U+6D74	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寓	U+5BD3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+裕	U+88D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+预	U+9884	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+豫	U+8C6B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驭	U+9A6D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鸳	U+9E33	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渊	U+6E0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+冤	U+51A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+元	U+5143	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+垣	U+57A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+袁	U+8881	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+原	U+539F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+援	U+63F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辕	U+8F95	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+园	U+56ED	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+员	U+5458	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+圆	U+5706	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猿	U+733F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+源	U+6E90	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缘	U+7F18	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+远	U+8FDC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+苑	U+82D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+愿	U+613F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怨	U+6028	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+院	U+9662	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曰	U+66F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+约	U+7EA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+越	U+8D8A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+跃	U+8DC3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钥	U+94A5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+岳	U+5CB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粤	U+7CA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+月	U+6708	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+悦	U+60A6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阅	U+9605	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+耘	U+8018	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+云	U+4E91	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郧	U+90E7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匀	U+5300	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+陨	U+9668	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+允	U+5141	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+运	U+8FD0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蕴	U+8574	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酝	U+915D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+晕	U+6655	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+韵	U+97F5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孕	U+5B55	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+匝	U+531D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砸	U+7838	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杂	U+6742	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栽	U+683D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哉	U+54C9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灾	U+707E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宰	U+5BB0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+载	U+8F7D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+再	U+518D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+在	U+5728	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咱	U+54B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+攒	U+6512	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+暂	U+6682	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赞	U+8D5E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赃	U+8D43	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脏	U+810F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+葬	U+846C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遭	U+906D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+糟	U+7CDF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+凿	U+51FF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+藻	U+85FB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枣	U+67A3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+早	U+65E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+澡	U+6FA1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蚤	U+86A4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+躁	U+8E81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+噪	U+566A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+造	U+9020	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皂	U+7682	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灶	U+7076	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+燥	U+71E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+责	U+8D23	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+择	U+62E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+则	U+5219	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+泽	U+6CFD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贼	U+8D3C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怎	U+600E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+增	U+589E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+憎	U+618E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+曾	U+66FE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赠	U+8D60	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+扎	U+624E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+喳	U+55B3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渣	U+6E23	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+札	U+672D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轧	U+8F67	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铡	U+94E1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+闸	U+95F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+眨	U+7728	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栅	U+6805	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+榨	U+69A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咋	U+548B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+乍	U+4E4D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炸	U+70B8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诈	U+8BC8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+摘	U+6458	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斋	U+658B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宅	U+5B85	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窄	U+7A84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+债	U+503A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+寨	U+5BE8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞻	U+77BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+毡	U+6BE1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+詹	U+8A79	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粘	U+7C98	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沾	U+6CBE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盏	U+76CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斩	U+65A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辗	U+8F97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+崭	U+5D2D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+展	U+5C55	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蘸	U+8638	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+栈	U+6808	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+占	U+5360	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+战	U+6218	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+站	U+7AD9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+湛	U+6E5B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+绽	U+7EFD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+樟	U+6A1F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+章	U+7AE0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+彰	U+5F70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+漳	U+6F33	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+张	U+5F20	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掌	U+638C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+涨	U+6DA8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+杖	U+6756	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+丈	U+4E08	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帐	U+5E10	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+账	U+8D26	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仗	U+4ED7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+胀	U+80C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瘴	U+7634	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+障	U+969C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+招	U+62DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昭	U+662D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+找	U+627E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+沼	U+6CBC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赵	U+8D75	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+照	U+7167	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+罩	U+7F69	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兆	U+5146	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肇	U+8087	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+召	U+53EC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遮	U+906E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+折	U+6298	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+哲	U+54F2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛰	U+86F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+辙	U+8F99	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+者	U+8005	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锗	U+9517	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蔗	U+8517	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+这	U+8FD9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浙	U+6D59	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+珍	U+73CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+斟	U+659F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+真	U+771F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+甄	U+7504	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砧	U+7827	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+臻	U+81FB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贞	U+8D1E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+针	U+9488	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侦	U+4FA6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枕	U+6795	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+疹	U+75B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诊	U+8BCA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+震	U+9707	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+振	U+632F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+镇	U+9547	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阵	U+9635	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蒸	U+84B8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挣	U+6323	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+睁	U+7741	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+征	U+5F81	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+狰	U+72F0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+争	U+4E89	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+怔	U+6014	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+整	U+6574	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拯	U+62EF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+正	U+6B63	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+政	U+653F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帧	U+5E27	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+症	U+75C7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+郑	U+90D1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+证	U+8BC1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+芝	U+829D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+枝	U+679D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+支	U+652F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+吱	U+5431	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蜘	U+8718	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+知	U+77E5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肢	U+80A2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+脂	U+8102	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+汁	U+6C41	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+之	U+4E4B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+织	U+7EC7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+职	U+804C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+直	U+76F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+植	U+690D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+殖	U+6B96	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+执	U+6267	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+值	U+503C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+侄	U+4F84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+址	U+5740	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+指	U+6307	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+止	U+6B62	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+趾	U+8DBE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+只	U+53EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+旨	U+65E8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纸	U+7EB8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+志	U+5FD7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+挚	U+631A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+掷	U+63B7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+至	U+81F3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+致	U+81F4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+置	U+7F6E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帜	U+5E1C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+峙	U+5CD9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+制	U+5236	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+智	U+667A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+秩	U+79E9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+稚	U+7A1A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+质	U+8D28	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+炙	U+7099	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+痔	U+75D4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滞	U+6EDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+治	U+6CBB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+窒	U+7A92	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+中	U+4E2D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+盅	U+76C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+忠	U+5FE0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钟	U+949F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+衷	U+8877	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+终	U+7EC8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+种	U+79CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肿	U+80BF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+重	U+91CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仲	U+4EF2	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+众	U+4F17	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+舟	U+821F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+周	U+5468	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+州	U+5DDE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+洲	U+6D32	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诌	U+8BCC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+粥	U+7CA5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+轴	U+8F74	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+肘	U+8098	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+帚	U+5E1A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咒	U+5492	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+皱	U+76B1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宙	U+5B99	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昼	U+663C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+骤	U+9AA4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+珠	U+73E0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+株	U+682A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛛	U+86DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+朱	U+6731	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+猪	U+732A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诸	U+8BF8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诛	U+8BDB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+逐	U+9010	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+竹	U+7AF9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+烛	U+70DB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+煮	U+716E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拄	U+62C4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+瞩	U+77A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘱	U+5631	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+主	U+4E3B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+著	U+8457	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柱	U+67F1	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+助	U+52A9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+蛀	U+86C0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+贮	U+8D2E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+铸	U+94F8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+筑	U+7B51	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+住	U+4F4F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+注	U+6CE8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祝	U+795D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+驻	U+9A7B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+抓	U+6293	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+爪	U+722A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拽	U+62FD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+专	U+4E13	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+砖	U+7816	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+转	U+8F6C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撰	U+64B0	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赚	U+8D5A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+篆	U+7BC6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桩	U+6869	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+庄	U+5E84	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+装	U+88C5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+妆	U+5986	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+撞	U+649E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+壮	U+58EE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+状	U+72B6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+椎	U+690E	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+锥	U+9525	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+追	U+8FFD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+赘	U+8D58	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坠	U+5760	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+缀	U+7F00	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+谆	U+8C06	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+准	U+51C6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+捉	U+6349	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+拙	U+62D9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卓	U+5353	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+桌	U+684C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+琢	U+7422	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+茁	U+8301	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+酌	U+914C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+啄	U+5544	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+着	U+7740	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+灼	U+707C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+浊	U+6D4A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+兹	U+5179	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+咨	U+54A8	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+资	U+8D44	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+姿	U+59FF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滋	U+6ECB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+淄	U+6DC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+孜	U+5B5C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+紫	U+7D2B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+仔	U+4ED4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+籽	U+7C7D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+滓	U+6ED3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+子	U+5B50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+自	U+81EA	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+渍	U+6E0D	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+字	U+5B57	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+鬃	U+9B03	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+棕	U+68D5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+踪	U+8E2A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+宗	U+5B97	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+综	U+7EFC	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+总	U+603B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纵	U+7EB5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+邹	U+90B9	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+走	U+8D70	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+奏	U+594F	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+揍	U+63CD	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+租	U+79DF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+足	U+8DB3	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+卒	U+5352	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+族	U+65CF	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+祖	U+7956	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+诅	U+8BC5	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+阻	U+963B	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+组	U+7EC4	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+钻	U+94BB	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+纂	U+7E82	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+嘴	U+5634	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+醉	U+9189	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+最	U+6700	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+罪	U+7F6A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+尊	U+5C0A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+遵	U+9075	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+昨	U+6628	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+左	U+5DE6	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+佐	U+4F50	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+柞	U+67DE	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+做	U+505A	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+作	U+4F5C	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+坐	U+5750	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+座	U+5EA7	Vonwaon Bitmap 16px (凤凰点阵体) 横向压缩
+ 	U+0020	GNU Unifont
+!	U+0021	GNU Unifont
+"	U+0022	GNU Unifont
+#	U+0023	GNU Unifont
+$	U+0024	GNU Unifont
+%	U+0025	GNU Unifont
+&	U+0026	GNU Unifont
+'	U+0027	GNU Unifont
+(	U+0028	GNU Unifont
+)	U+0029	GNU Unifont
+*	U+002A	GNU Unifont
++	U+002B	GNU Unifont
+,	U+002C	GNU Unifont
+-	U+002D	GNU Unifont
+.	U+002E	GNU Unifont
+/	U+002F	GNU Unifont
+0	U+0030	GNU Unifont
+1	U+0031	GNU Unifont
+2	U+0032	GNU Unifont
+3	U+0033	GNU Unifont
+4	U+0034	GNU Unifont
+5	U+0035	GNU Unifont
+6	U+0036	GNU Unifont
+7	U+0037	GNU Unifont
+8	U+0038	GNU Unifont
+9	U+0039	GNU Unifont
+:	U+003A	GNU Unifont
+;	U+003B	GNU Unifont
+<	U+003C	GNU Unifont
+=	U+003D	GNU Unifont
+>	U+003E	GNU Unifont
+?	U+003F	GNU Unifont
+@	U+0040	GNU Unifont
+A	U+0041	GNU Unifont
+B	U+0042	GNU Unifont
+C	U+0043	GNU Unifont
+D	U+0044	GNU Unifont
+E	U+0045	GNU Unifont
+F	U+0046	GNU Unifont
+G	U+0047	GNU Unifont
+H	U+0048	GNU Unifont
+I	U+0049	GNU Unifont
+J	U+004A	GNU Unifont
+K	U+004B	GNU Unifont
+L	U+004C	GNU Unifont
+M	U+004D	GNU Unifont
+N	U+004E	GNU Unifont
+O	U+004F	GNU Unifont
+P	U+0050	GNU Unifont
+Q	U+0051	GNU Unifont
+R	U+0052	GNU Unifont
+S	U+0053	GNU Unifont
+T	U+0054	GNU Unifont
+U	U+0055	GNU Unifont
+V	U+0056	GNU Unifont
+W	U+0057	GNU Unifont
+X	U+0058	GNU Unifont
+Y	U+0059	GNU Unifont
+Z	U+005A	GNU Unifont
+[	U+005B	GNU Unifont
+\	U+005C	GNU Unifont
+]	U+005D	GNU Unifont
+^	U+005E	GNU Unifont
+_	U+005F	GNU Unifont
+`	U+0060	GNU Unifont
+a	U+0061	GNU Unifont
+b	U+0062	GNU Unifont
+c	U+0063	GNU Unifont
+d	U+0064	GNU Unifont
+e	U+0065	GNU Unifont
+f	U+0066	GNU Unifont
+g	U+0067	GNU Unifont
+h	U+0068	GNU Unifont
+i	U+0069	GNU Unifont
+j	U+006A	GNU Unifont
+k	U+006B	GNU Unifont
+l	U+006C	GNU Unifont
+m	U+006D	GNU Unifont
+n	U+006E	GNU Unifont
+o	U+006F	GNU Unifont
+p	U+0070	GNU Unifont
+q	U+0071	GNU Unifont
+r	U+0072	GNU Unifont
+s	U+0073	GNU Unifont
+t	U+0074	GNU Unifont
+u	U+0075	GNU Unifont
+v	U+0076	GNU Unifont
+w	U+0077	GNU Unifont
+x	U+0078	GNU Unifont
+y	U+0079	GNU Unifont
+z	U+007A	GNU Unifont
+{	U+007B	GNU Unifont
+|	U+007C	GNU Unifont
+}	U+007D	GNU Unifont
+~	U+007E	GNU Unifont
