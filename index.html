@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GameHanFont · 复古游戏汉化点阵字库</title>
-<meta name="description" content="面向复古游戏汉化的中文点阵字库：7 / 8 / 10 / 12 / 14 / 16 px、16px 黑体、8×16 窄体与 24×15，GB2312 一级汉字 + 符号 + 半角英数，提供 TTF、BDF、BIN、TBL、HEX、PNG 图集。">
+<meta name="description" content="面向复古游戏汉化的中文点阵字库：7 / 8 / 10 / 12 / 14 / 16 / 18 / 20 px、粗体、宋体、仿宋、8×16 窄体与 24×15，GB2312 全部 6763 汉字 + 符号 + 半角英数，提供 TTF、BDF、BIN、TBL、HEX、PNG 图集。">
 <style>
   :root {
     --bg: #121214; --panel: #1b1b20; --panel2: #24242b; --line: #33333d;
@@ -133,7 +133,7 @@
   <div class="wrap">
     <a class="logo" href="#"><canvas id="logoCanvas"></canvas><span>GameHanFont</span><span class="ver" id="ver">v</span></a>
     <nav>
-      <a href="#changes">本版修正</a><a href="#tester">试字</a><a href="#sizes">规格与下载</a><a href="#browser">字符查询</a><a href="#formats">格式</a><a href="#feedback">反馈</a><a href="#license">授权</a>
+      <a href="#changes">本版修正</a><a href="#tester">试字</a><a href="#sizes">规格与下载</a><a href="#kai">大号字体</a><a href="#browser">字符查询</a><a href="#formats">格式</a><a href="#feedback">反馈</a><a href="#license">授权</a>
       <a id="repoLink" href="#">GitHub</a>
     </nav>
   </div>
@@ -157,6 +157,28 @@
   <div class="wrap">
     <h2>修正记录</h2>
     <p class="sub">只展示改动过的字形，前后对比。</p>
+    <div class="panel" style="margin-bottom:16px">
+      <b>v0.2.10 · 新增 18px / 20px 黑体与粗体</b>
+      <div class="ba-col" id="ba210"></div>
+    </div>
+    <div class="panel" style="margin-bottom:16px">
+      <b>v0.2.9 · 新增粗体（竖笔加粗）与 16px 点阵黑体</b>
+      <div class="ba-col" id="ba29"></div>
+    </div>
+    <div class="panel" style="margin-bottom:16px">
+      <b>v0.2.8 · 全部规格补齐 GB2312 二级字（3008 字），共 6763 个汉字</b>
+      <div class="ba-col" id="ba28"></div>
+    </div>
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="panel"><b>v0.2.7 · 16px 默认改为黑体（不再使用凤凰点阵体）</b><div class="ba-col" id="ba27a"></div></div>
+      <div class="panel"><b>v0.2.7 · 8×16 窄体改由 16px 黑体压缩</b><div class="ba-col" id="ba27b"></div></div>
+    </div>
+    <div class="panel" style="margin-bottom:16px">
+      <b>v0.2.6 · 10px / 12px：同步上游缝合像素 2026.11.10 重绘字形（走之旁等）</b>
+      <div class="ba" id="ba26_10"></div>
+      <div class="ba" id="ba26_12" style="margin-top:10px"></div>
+      <span class="sub" id="ba26note"></span>
+    </div>
     <div class="panel" style="margin-bottom:16px">
       <b>v0.2.0 · 8px：笔画粘连的字换成更通透的 7×7 字形</b>
       <div class="ba" id="ba8"></div>
@@ -199,8 +221,19 @@ Press START. Save? [Yes/No]</textarea>
 <section id="sizes">
   <div class="wrap">
     <h2>规格与下载</h2>
-    <p class="sub">每个尺寸都包含 GB2312 一级汉字 3755 字 + GB2312 符号区（共 4437 全角字）和 95 个半角 ASCII。</p>
+    <p class="sub">每个尺寸都包含 GB2312 全部汉字 6763 字（一级 3755 + 二级 3008）+ 符号区，共 7445 个全角字，和 95 个半角 ASCII。只需一级字时，BIN 取前 4437 个字即可。</p>
     <div class="sizes" id="sizeCards"></div>
+  </div>
+</section>
+
+<section id="kai">
+  <div class="wrap">
+    <h2>大号字体 · GameHanFont Kai（矢量楷体）</h2>
+    <p class="sub">给不受点阵限制的引擎和大字号场景用：基于霞鹜文楷 GB，裁剪到 GB2312 全部 6763 个汉字 + 符号 + 半角英数，字形未改。Regular / Medium 两种粗细，TTF 格式。</p>
+    <div class="panel">
+      <img src="preview/kai-sample.png" alt="GameHanFont Kai 示例" style="max-width:100%;display:block;border-radius:6px">
+      <p style="margin:12px 0 0"><a class="btn" href="dist/kai/GameHanFont-Kai-Regular.ttf" download>下载 Regular</a> <a class="btn" href="dist/kai/GameHanFont-Kai-Medium.ttf" download>下载 Medium</a></p>
+    </div>
   </div>
 </section>
 
@@ -290,9 +323,13 @@ Press START. Save? [Yes/No]</textarea>
         <ul class="credits">
           <li><b>Fusion Pixel</b>（缝合像素）· TakWolf · OFL 1.1</li>
           <li><b>ChillBitmap</b>（寒蝉点阵体）· warren2060 · OFL 1.1</li>
-          <li><b>Vonwaon Bitmap</b>（凤凰点阵体）· Haoyu Qiu · CC0 1.0</li>
           <li><b>GNU Unifont</b> · Roman Czyborra, Paul Hardy 等 · OFL 1.1（16px 半角、8×16 符号）</li>
-          <li><b>Noto Sans CJK SC</b>（思源黑体）· Adobe · OFL 1.1（14px / 16px 黑体、24×15）</li>
+          <li><b>Noto Sans CJK SC</b>（思源黑体）· Adobe · OFL 1.1（14px / 16px 黑体、8×16、24×15，24px 半角）</li>
+          <li><b>ISAS 点阵宋体 / 仿宋</b> · 中国科学院软件研究所（1988）· X.Org font-isas-misc 授权（16px 粗宋、16px 仿宋、24px 宋体）</li>
+          <li><b>ConcisePixel 10</b> · yzdnn · OFL 1.1（10px 二级字、10px-bold）</li>
+          <li><b>Z Labs Pixel 12px</b>（Z工坊像素黑体）· Astro_2539 · OFL 1.1（12px 二级字）</li>
+          <li><b>ZhengGeDianHei 16</b> · yzdnn（基于 DotGothic16）· OFL 1.1（16px-dianhei）</li>
+          <li><b>LXGW WenKai GB</b>（霞鹜文楷 GB）· LXGW · OFL 1.1（大号字体 GameHanFont Kai，改名发布）</li>
         </ul>
         <span class="sub">每个字的来源见字符查询，或各尺寸 <code>glyphs/&lt;尺寸&gt;/provenance.tsv</code>。</span>
       </div>
@@ -309,7 +346,7 @@ const CONFIG = {
   distDir: "dist/",
 };
 
-const SIZE_COLORS = ["#ff5a4e", "#7fd1b9", "#f2c14e", "#8fa8ff", "#d39bff", "#ff9f6b", "#4dd0e1"];
+const SIZE_COLORS = ["#ff5a4e", "#7fd1b9", "#f2c14e", "#8fa8ff", "#d39bff", "#ff9f6b", "#4dd0e1", "#b5e06b", "#ff7fb0", "#9fd3ff", "#e8c39e"];
 const THEMES = {
   night: { bg: "#0b0b0d", fg: "#ffffff", border: "#26324f" },
   gb:    { bg: "#9bbc0f", fg: "#0f380f", border: "#306230" },
@@ -474,8 +511,8 @@ async function renderSizes() {
         <dt>半角</dt><dd>${s.half[0]}×${s.half[1]} 格 · ${s.halfCount} 字 · ${s.bpg.halfwidth} B/字</dd>
         <dt>步进</dt><dd>全角 ${f.advance.fullwidth} px · 半角 ${f.advance.halfwidth} px</dd>
       </dl>
-      <div class="bar">${srcNames.map((n, i) => `<i style="width:${100 * s.sources[n] / srcTotal}%;background:${SIZE_COLORS[i % 7]}" title="${n}: ${s.sources[n]}"></i>`).join("")}</div>
-      <div class="legend">${srcNames.map((n, i) => `<span><i style="background:${SIZE_COLORS[i % 7]}"></i>${n} ${s.sources[n]}</span>`).join("")}</div>
+      <div class="bar">${srcNames.map((n, i) => `<i style="width:${100 * s.sources[n] / srcTotal}%;background:${SIZE_COLORS[i % SIZE_COLORS.length]}" title="${n}: ${s.sources[n]}"></i>`).join("")}</div>
+      <div class="legend">${srcNames.map((n, i) => `<span><i style="background:${SIZE_COLORS[i % SIZE_COLORS.length]}"></i>${n} ${s.sources[n]}</span>`).join("")}</div>
       <div class="dl">${fileLinks}</div>`;
     host.appendChild(card);
     const lay = layout(f, "勇者斗恶龙 HP 120\n魔王的城堡在北方。", {});
@@ -567,7 +604,7 @@ function doSearch(q) {
   else if (/^[a-f0-9]{4}$/i.test(q) && INDEX.gb2312.includes(q.toUpperCase())) c = INDEX.charset[INDEX.gb2312.indexOf(q.toUpperCase())];
   else c = [...q][0];
   const i = INDEX.charset.indexOf(c);
-  if (i < 0 && INDEX.halfCharset.indexOf(c) < 0) { document.getElementById("detail").innerHTML = `<h3>${c}</h3><p class="codes">不在字库中（GB2312 一级汉字 + 符号 + ASCII）。</p>`; return; }
+  if (i < 0 && INDEX.halfCharset.indexOf(c) < 0) { document.getElementById("detail").innerHTML = `<h3>${c}</h3><p class="codes">不在字库中（GB2312 全部汉字 + 符号 + ASCII）。</p>`; return; }
   selected = c;
   if (i >= 0) document.getElementById("zone").value = parseInt(INDEX.gb2312[i].substr(0, 2), 16) - 0xA0;
   renderGrid(); renderDetail();
@@ -589,6 +626,63 @@ function paint(cv, glyphs, scale, fg, bg, gapPx = 0) {
 async function renderChanges() {
   let ch;
   try { ch = await (await fetch(CONFIG.dataDir + "changes.json")).json(); } catch (e) { document.getElementById("changes").style.display = "none"; return; }
+  const pairs = (host, g, sc) => {
+    host.innerHTML = "";
+    [...g.chars].forEach((c, i) => {
+      const fig = document.createElement("figure");
+      const pair = document.createElement("div"); pair.className = "pair";
+      const a = document.createElement("canvas"), b = document.createElement("canvas");
+      paint(a, [hexGlyph(g.old[i], g.w, g.h)], sc, "#9e9aa6", "#0b0b0d");
+      paint(b, [hexGlyph(g.new[i], g.w, g.h)], sc, "#ffffff", "#0b0b0d");
+      const ar = document.createElement("span"); ar.className = "arrow"; ar.textContent = "→";
+      pair.append(a, ar, b);
+      const cap = document.createElement("figcaption"); cap.textContent = c;
+      fig.append(pair, cap); host.appendChild(fig);
+    });
+  };
+  if (ch.v0210) {
+    const host = document.getElementById("ba210"); host.innerHTML = "";
+    for (const r of ch.v0210.rows) {
+      const t = document.createElement("span"); t.className = "tag new"; t.textContent = r.id;
+      const cv = document.createElement("canvas");
+      paint(cv, r.g.map(h => hexGlyph(h, r.w, r.h)), 2, "#ffffff", "#0b0b0d");
+      host.append(t, cv);
+    }
+  }
+  if (ch.v029) {
+    const host = document.getElementById("ba29"); host.innerHTML = "";
+    for (const r of ch.v029.rows) {
+      const t = document.createElement("span"); t.className = "tag" + (r.id.includes("bold") || r.id.includes("dianhei") ? " new" : ""); t.textContent = r.id;
+      const cv = document.createElement("canvas");
+      paint(cv, r.g.map(h => hexGlyph(h, r.w, r.h)), r.h <= 12 ? 3 : 2, r.id.includes("bold") || r.id.includes("dianhei") ? "#ffffff" : "#9e9aa6", "#0b0b0d");
+      host.append(t, cv);
+    }
+  }
+  if (ch.v028) {
+    const host = document.getElementById("ba28"); host.innerHTML = "";
+    for (const r of ch.v028.rows) {
+      const t = document.createElement("span"); t.className = "tag new"; t.textContent = r.id;
+      const cv = document.createElement("canvas");
+      paint(cv, r.g.map(h => hexGlyph(h, r.w, r.h)), r.h <= 12 ? 3 : 2, "#ffffff", "#0b0b0d");
+      host.append(t, cv);
+    }
+  }
+  if (ch.v027) {
+    for (const [hid, key] of [["ba27a", "r16"], ["ba27b", "r816"]]) {
+      const r = ch.v027[key], host = document.getElementById(hid); host.innerHTML = "";
+      for (const [lab, k, fg, cls] of [["v0.2.6 · 凤凰点阵体", "old", "#9e9aa6", ""], ["v0.2.7 · 黑体", "new", "#ffffff", " new"]]) {
+        const t = document.createElement("span"); t.className = "tag" + cls; t.textContent = lab;
+        const cv = document.createElement("canvas");
+        paint(cv, r[k].map(h => hexGlyph(h, r.w, r.h)), 2, fg, "#0b0b0d");
+        host.append(t, cv);
+      }
+    }
+  }
+  if (ch.v026) {
+    pairs(document.getElementById("ba26_10"), ch.v026["10px"], 3);
+    pairs(document.getElementById("ba26_12"), ch.v026["12px"], 2);
+    document.getElementById("ba26note").textContent = `10px 共 ${ch.v026["10px"].total} 字、12px 共 ${ch.v026["12px"].total} 字更新，此处各展示一部分；灰色为 v0.2.5，白色为 v0.2.6。`;
+  }
   const g8 = ch.glyph8, host = document.getElementById("ba8");
   host.innerHTML = "";
   [...g8.chars].forEach((c, i) => {
