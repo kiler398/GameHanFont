@@ -1,0 +1,65 @@
+GameHanFont 增量补丁 v0.2.12 → v0.2.13
+
+用法：在仓库根目录解压覆盖。本文件看完可删除，不用提交。
+无需删除文件。
+
+新增 5 个，更新 54 个：
+  + dist/hd/sans-96x88/GameHanFont-Sans-HD96x88.csv
+  + dist/hd/sans-96x88/GameHanFont-Sans-HD96x88.tbl
+  + dist/hd/sans-96x88/GameHanFont-Sans-HD96x88.zip
+  + dist/hd/sans-96x88/使用说明.txt
+  + preview/hd-sans-96x88.png
+  * CHANGELOG.md
+  * README.md
+  * dist/10px-bold/GameHanFont-10px-bold.json
+  * dist/10px-bold/GameHanFont-10px-bold.ttf
+  * dist/10px/GameHanFont-10px.json
+  * dist/10px/GameHanFont-10px.ttf
+  * dist/12px/GameHanFont-12px.json
+  * dist/12px/GameHanFont-12px.ttf
+  * dist/14px-bold/GameHanFont-14px-bold.json
+  * dist/14px-bold/GameHanFont-14px-bold.ttf
+  * dist/14px/GameHanFont-14px.json
+  * dist/14px/GameHanFont-14px.ttf
+  * dist/16px-bold/GameHanFont-16px-bold.json
+  * dist/16px-bold/GameHanFont-16px-bold.ttf
+  * dist/16px-dianhei/GameHanFont-16px-dianhei.json
+  * dist/16px-dianhei/GameHanFont-16px-dianhei.ttf
+  * dist/16px-fangsong/GameHanFont-16px-fangsong.json
+  * dist/16px-fangsong/GameHanFont-16px-fangsong.ttf
+  * dist/16px-song/GameHanFont-16px-song.json
+  * dist/16px-song/GameHanFont-16px-song.ttf
+  * dist/16px/GameHanFont-16px.json
+  * dist/16px/GameHanFont-16px.ttf
+  * dist/18px-bold/GameHanFont-18px-bold.json
+  * dist/18px-bold/GameHanFont-18px-bold.ttf
+  * dist/18px/GameHanFont-18px.json
+  * dist/18px/GameHanFont-18px.ttf
+  * dist/20px-bold/GameHanFont-20px-bold.json
+  * dist/20px-bold/GameHanFont-20px-bold.ttf
+  * dist/20px/GameHanFont-20px.json
+  * dist/20px/GameHanFont-20px.ttf
+  * dist/24px-song/GameHanFont-24px-song.json
+  * dist/24px-song/GameHanFont-24px-song.ttf
+  * dist/24x15/GameHanFont-24x15.json
+  * dist/24x15/GameHanFont-24x15.ttf
+  * dist/7px/GameHanFont-7px.json
+  * dist/7px/GameHanFont-7px.ttf
+  * dist/8px/GameHanFont-8px.json
+  * dist/8px/GameHanFont-8px.ttf
+  * dist/8x14-bold/GameHanFont-8x14-bold.json
+  * dist/8x14-bold/GameHanFont-8x14-bold.ttf
+  * dist/8x14/GameHanFont-8x14.json
+  * dist/8x14/GameHanFont-8x14.ttf
+  * dist/8x16-bold/GameHanFont-8x16-bold.json
+  * dist/8x16-bold/GameHanFont-8x16-bold.ttf
+  * dist/8x16/GameHanFont-8x16.json
+  * dist/8x16/GameHanFont-8x16.ttf
+  * dist/hd/sans-96x88/GameHanFont-Sans-HD96x88.json
+  * dist/kai/GameHanFont-Kai-Medium.ttf
+  * dist/kai/GameHanFont-Kai-Regular.ttf
+  * dist/sans/GameHanFont-Sans-Medium.otf
+  * dist/sans/GameHanFont-Sans-Regular.otf
+  * index.html
+  * site/data/changes.json
+  * site/data/index.json

@@ -3,4 +3,6 @@ https://github.com/notofonts/noto-cjk
 Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 
 Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
-GameHanFont uses it for the 14px / 16px hei and 24x15 sizes (outlines rendered to 1-bit pixels).
+GameHanFont uses it for the hei pixel sizes (14 / 16 / 18 / 20px, 24x15, 8x16, 8x14 and their bold styles; outlines
+rendered to 1-bit pixels), and as GameHanFont Sans (dist/sans): a Modified Version subset to GB2312 + ASCII and
+renamed, glyphs unchanged; dist/hd holds high-resolution glyph pages rendered from it.

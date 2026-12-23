@@ -133,7 +133,7 @@
   <div class="wrap">
     <a class="logo" href="#"><canvas id="logoCanvas"></canvas><span>GameHanFont</span><span class="ver" id="ver">v</span></a>
     <nav>
-      <a href="#changes">本版修正</a><a href="#tester">试字</a><a href="#sizes">规格与下载</a><a href="#kai">大号字体</a><a href="#browser">字符查询</a><a href="#formats">格式</a><a href="#feedback">反馈</a><a href="#license">授权</a>
+      <a href="#changes">本版修正</a><a href="#tester">试字</a><a href="#sizes">规格与下载</a><a href="#sans">大号字体</a><a href="#browser">字符查询</a><a href="#formats">格式</a><a href="#feedback">反馈</a><a href="#license">授权</a>
       <a id="repoLink" href="#">GitHub</a>
     </nav>
   </div>
@@ -157,6 +157,10 @@
   <div class="wrap">
     <h2>修正记录</h2>
     <p class="sub">只展示改动过的字形，前后对比。</p>
+    <div class="panel" style="margin-bottom:16px">
+      <b>v0.2.11 · 去掉思源黑体点阵化的“黑块”；新增 8×16 粗体、8×14 与 8×14 粗体</b>
+      <div class="ba-col" id="ba211"></div>
+    </div>
     <div class="panel" style="margin-bottom:16px">
       <b>v0.2.10 · 新增 18px / 20px 黑体与粗体</b>
       <div class="ba-col" id="ba210"></div>
@@ -223,6 +227,50 @@ Press START. Save? [Yes/No]</textarea>
     <h2>规格与下载</h2>
     <p class="sub">每个尺寸都包含 GB2312 全部汉字 6763 字（一级 3755 + 二级 3008）+ 符号区，共 7445 个全角字，和 95 个半角 ASCII。只需一级字时，BIN 取前 4437 个字即可。</p>
     <div class="sizes" id="sizeCards"></div>
+  </div>
+</section>
+
+<section id="sans">
+  <div class="wrap">
+    <h2>大号字体 · GameHanFont Sans（矢量黑体）与 8 倍高清字库图</h2>
+    <p class="sub">基于思源黑体，裁剪到 GB2312 全部 6763 字，字形未改。另附 8 倍高清字库图：每格 96×88、字面 80×80、Medium 84px，抗锯齿白字透明底，适合 12×11 格老游戏的高清贴图替换（如 PS1 + DuckStation）。</p>
+    <div class="panel">
+      <img src="preview/sans-sample.png" alt="GameHanFont Sans 示例" style="max-width:100%;display:block;border-radius:6px">
+      <p style="margin:12px 0 0"><a class="btn" href="dist/sans/GameHanFont-Sans-Regular.otf" download>下载 Regular</a> <a class="btn" href="dist/sans/GameHanFont-Sans-Medium.otf" download>下载 Medium</a></p>
+    </div>
+    <h3 id="hd" style="margin:28px 0 8px">8 倍高清字库图 + 码表（给高清汉化 / 贴图替换用）</h3>
+    <p class="sub">原版 12×11 格、10×10 字面的老游戏放大 8 倍：每格 96×88，字面 80×80 在格子左上角，右侧 16、底部 8 像素留白，和原版位置一致。GameHanFont Sans Medium 84px，白字透明底、抗锯齿，配色和阴影按游戏另加。共 8 张图、7445 字，按 GB2312 顺序排列。</p>
+    <div class="panel">
+      <img src="preview/hd-sans-96x88.png" alt="8 倍高清字库图（局部，绿框为 80×80 字面）" style="max-width:100%;display:block;border-radius:6px">
+      <span class="sub">局部预览：灰线是 96×88 格子，绿框是 80×80 字面。</span>
+      <div class="grid2" style="margin-top:16px">
+        <div>
+          <b>怎么用</b>
+          <ol class="sub" style="margin:8px 0 0 18px;padding:0;line-height:1.8">
+            <li>在码表（.tbl）或索引表（.csv）里找到要的字：GB2312 编码、第几页、x、y</li>
+            <li>按 x、y 从对应 PNG 截取 96×88 的格子</li>
+            <li>按游戏原字库图的排列拼成新字库图；游戏用自己的编码时，按游戏码表对照本码表换算</li>
+            <li>按原图加配色、描边或阴影，保存为模拟器要求的文件名，纹理过滤设为最近邻</li>
+          </ol>
+          <p class="sub" style="margin-top:8px">其他倍数：字号 ≈ 目标字面像素 ÷ 0.95，用 GameHanFont Sans 自行生成。</p>
+          <p style="margin:12px 0 0">
+            <a class="btn" href="dist/hd/sans-96x88/GameHanFont-Sans-HD96x88.zip" download>一键下载（图 + 码表 + 索引）</a>
+            <a class="btn" href="dist/hd/sans-96x88/GameHanFont-Sans-HD96x88.tbl" download>码表 .tbl</a>
+            <a class="btn" href="dist/hd/sans-96x88/GameHanFont-Sans-HD96x88.csv" download>索引 .csv</a>
+          </p>
+        </div>
+        <div>
+          <b>查字</b>
+          <p class="sub" style="margin:6px 0 8px">输入一个或多个汉字，显示它在哪张图、哪个坐标，以及截取出来的样子。</p>
+          <input id="hdq" value="勇者斗恶龙" maxlength="12" style="width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:#0b0b0d;color:#fff;font-size:16px">
+          <div style="margin:10px 0 6px;display:flex;gap:8px;align-items:center" class="sub">配色
+            <input type="color" id="hdfg" value="#e8e2f0"> 阴影 <input type="checkbox" id="hdsh" checked>
+          </div>
+          <canvas id="hdcv" style="max-width:100%;border-radius:6px;background:#18161e"></canvas>
+          <div id="hdinfo" class="sub" style="margin-top:6px;font-family:monospace;white-space:pre-wrap"></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -328,6 +376,7 @@ Press START. Save? [Yes/No]</textarea>
           <li><b>ISAS 点阵宋体 / 仿宋</b> · 中国科学院软件研究所（1988）· X.Org font-isas-misc 授权（16px 粗宋、16px 仿宋、24px 宋体）</li>
           <li><b>ConcisePixel 10</b> · yzdnn · OFL 1.1（10px 二级字、10px-bold）</li>
           <li><b>Z Labs Pixel 12px</b>（Z工坊像素黑体）· Astro_2539 · OFL 1.1（12px 二级字）</li>
+          <li><b>GameHanFont Sans</b> 由 Noto Sans CJK SC（思源黑体）裁剪改名，保留其版权声明与 OFL 1.1 授权</li>
           <li><b>ZhengGeDianHei 16</b> · yzdnn（基于 DotGothic16）· OFL 1.1（16px-dianhei）</li>
           <li><b>LXGW WenKai GB</b>（霞鹜文楷 GB）· LXGW · OFL 1.1（大号字体 GameHanFont Kai，改名发布）</li>
         </ul>
@@ -640,6 +689,15 @@ async function renderChanges() {
       fig.append(pair, cap); host.appendChild(fig);
     });
   };
+  if (ch.v0211) {
+    const host = document.getElementById("ba211"); host.innerHTML = "";
+    for (const r of ch.v0211.rows) {
+      const t = document.createElement("span"); t.className = "tag" + (r.old ? "" : " new"); t.textContent = r.label;
+      const cv = document.createElement("canvas");
+      paint(cv, r.g.map(h => hexGlyph(h, r.w, r.h)), r.w <= 8 ? 3 : 2, r.old ? "#9e9aa6" : "#ffffff", "#0b0b0d");
+      host.append(t, cv);
+    }
+  }
   if (ch.v0210) {
     const host = document.getElementById("ba210"); host.innerHTML = "";
     for (const r of ch.v0210.rows) {
@@ -712,6 +770,40 @@ async function renderChanges() {
     h12.append(t, cv);
   }
 }
+
+// ---------------------------------------------------------------- HD page lookup
+let HDIDX = null; const HDPAGES = {};
+const HDBASE = CONFIG.distDir + "hd/sans-96x88/";
+function hdPage(n) {
+  if (!HDPAGES[n]) HDPAGES[n] = new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = HDBASE + `GameHanFont-Sans-HD96x88-${String(n).padStart(2, "0")}.png`; });
+  return HDPAGES[n];
+}
+async function hdRender() {
+  const q = [...document.getElementById("hdq").value].filter(c => c.trim()).slice(0, 12);
+  const cv = document.getElementById("hdcv"), info = document.getElementById("hdinfo");
+  try { if (!HDIDX) HDIDX = await (await fetch(HDBASE + "GameHanFont-Sans-HD96x88.json")).json(); }
+  catch (e) { info.textContent = "高清字库图未部署在此处，请从仓库 dist/hd/ 下载。"; return; }
+  const CW = HDIDX.cell[0], CH = HDIDX.cell[1];
+  cv.width = Math.max(1, q.length) * CW; cv.height = CH;
+  const ctx = cv.getContext("2d"); ctx.fillStyle = "#18161e"; ctx.fillRect(0, 0, cv.width, cv.height);
+  const fg = document.getElementById("hdfg").value, sh = document.getElementById("hdsh").checked;
+  const lines = [];
+  for (let i = 0; i < q.length; i++) {
+    const g = HDIDX.glyphs[q[i]];
+    if (!g) { lines.push(`${q[i]}  不在 GB2312 字表中`); continue; }
+    lines.push(`${q[i]}  GB2312 ${g.gb2312}  第 ${g.page} 页  x=${g.x} y=${g.y}`);
+    const im = await hdPage(g.page);
+    const t = document.createElement("canvas"); t.width = CW; t.height = CH; const tc = t.getContext("2d");
+    tc.drawImage(im, g.x, g.y, CW, CH, 0, 0, CW, CH);
+    const tint = (col) => { const u = document.createElement("canvas"); u.width = CW; u.height = CH; const uc = u.getContext("2d");
+      uc.drawImage(t, 0, 0); uc.globalCompositeOperation = "source-in"; uc.fillStyle = col; uc.fillRect(0, 0, CW, CH); return u; };
+    if (sh) ctx.drawImage(tint("#0a0a10"), i * CW + 4, 4);
+    ctx.drawImage(tint(fg), i * CW, 0);
+  }
+  info.textContent = lines.join("\n");
+}
+for (const id of ["hdq", "hdfg", "hdsh"]) document.addEventListener("input", e => { if (e.target.id === id) hdRender(); });
+setTimeout(hdRender, 300);
 
 // ---------------------------------------------------------------- hero & boot
 async function renderHero() {
